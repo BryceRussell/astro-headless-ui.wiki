@@ -1,6 +1,6 @@
 # Introduction
 
-Astro Headless UI is a component library that gives users complete control over how their components are rendered
+Astro Headless UI is a component library that gives users complete control over how their components are rendered and offers utilities to make creating websites easier
 
 ## Slots API
 
