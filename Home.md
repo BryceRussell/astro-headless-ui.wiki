@@ -8,7 +8,7 @@ This library mostly takes advantage of Astro's slot API to give complete control
 
 Slots can be used two different ways
 
-### Regular Slot
+### Slot
 
 Pass an element to a slot using the `slot` attribute
 
