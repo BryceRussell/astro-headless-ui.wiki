@@ -1,5 +1,3 @@
-# `<Pagination>`
-
 Navigation for a paginated routes
 
 **Note**: This is component is generated server side for paginated routes like `/posts/1`, `/posts/2`, `/posts/3`, its does NOT work for client side pagination
