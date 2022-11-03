@@ -1,4 +1,4 @@
-Navigation for a paginated routes
+Link navigation for paginated routes
 
 **Note**: This is component is generated server side for paginated routes like `/posts/1`, `/posts/2`, `/posts/3`, its does NOT work for client side pagination
 
@@ -58,19 +58,19 @@ Current page number
 
 **Default**: `2`
 
-number of pages to display at the start
+Number of pages to display at the start
 
 ### `end?: string|number`
 
 **Default**: `2`
 
-number of pages to display at the end
+Number of pages to display at the end
 
 ### `middle?: string|number`
 
 **Default**: `2`
 
-number of pages to display on either side of the current active page
+Number of pages to display on either side of the current active page
 
 ### `index?: boolean`
 
