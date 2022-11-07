@@ -31,3 +31,8 @@ This example uses the same tag on the wrapping element as the slot name (`active
     {link => <a href={link.href}>{link.text}</a>}
 </active>
 ```
+
+## Components
+
+- **[`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)**
+- **[`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)**
