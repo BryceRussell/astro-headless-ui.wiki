@@ -34,5 +34,7 @@ This example uses the same tag on the wrapping element as the slot name (`active
 
 ## Components
 
+### [`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)
 ### [`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)
 ### [`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)
+### [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)
