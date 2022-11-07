@@ -5,7 +5,21 @@ Displays a ratio/fraction of elements like 2.5/5 or 5/10, useful for star rating
 - Display a ratio/fraction of elements
 - Supports halved stars for star ratings
 
+**Example**:
 
+![Example of a star rating for products](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/rating/example-1.PNG)
+
+```tsx
+---
+import { Rating } from 'astro-headless-ui';
+import { Icon } from 'astro-icon';
+---
+<Rating total="5" active="2.5">
+    <Icon slot="active" name="codicon:star-full"></Icon>
+    <Icon slot="half" name="codicon:star-half"></Icon>
+    <Icon slot="disabled" name="codicon:star-empty"></Icon>
+</Rating>
+```
 
 ## Props
 
