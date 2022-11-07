@@ -33,29 +33,21 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts').then(res
 
 ## Props
 
-### `data`
-
-**Type**: `any[]`
+### `data: any[]`
 
 Array of data to split into pages
 
-### `size`
-
-**Type**: `string | number`
+### `size?: string|number`
 
 **Default**: `10`
 
 Number of items assigned to a page
 
-### `page`
-
-**Type**: `string | number`
+### `page: string|number`
 
 **Default**: `1`
 
-Number of page to display/render, designed to be used in SSR with `Astro.params`
-
-**Note**: Paginating an index requires a rest route ([`[...page].astro`](https://docs.astro.build/en/core-concepts/routing/#rest-parameters))
+Page number of page to display/render
 
 **Example**:
 
