@@ -38,3 +38,4 @@ This example uses the same tag on the wrapping element as the slot name (`active
 ### [`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)
 ### [`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)
 ### [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)
+### [`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)
