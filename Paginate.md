@@ -5,8 +5,9 @@ This is the SSR component version of Astro's SSG [`paginate()`](https://docs.ast
 **Features**:
 
 - Paginate an array of data
-- Target a specific page using the page number as a named slot
 - Compatible with `<Pagination>` component for page navigation
+- Alternatively render a specific page using the page number as a named slot
+- **New**: Render an 'error' page using the `error` slot if a page number that doesn't exist is accessed
 
 **Example**:
 
@@ -72,6 +73,10 @@ Default for render for page
 </Paginate>
 ```
 
+### `error`
+
+This slot is rendered if the page number is larger than the total number of pages **Example**: trying to access page `11` when there are only `10` pages
+
 ### `[number]`
 
 Target a specific page for an alternative render using the page number as a named slot
@@ -113,7 +118,7 @@ interface Page {
 
 ## Examples
 
-### Adding Navigation with Pagination
+### Adding navigation with Pagination
 
 Easily add page navigation to your page using the `<Pagination>` component
 
@@ -140,5 +145,65 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
             </Pagination>
         </nav>
     )}
+</Paginate>
+```
+
+### Alternative render for first page
+
+Target a page for alternative render by using the page number as a named slot
+
+```tsx
+---
+const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
+    .then(response => response.json())
+---
+<Paginate data={posts} size="10" page={Astro.params.page}>
+    <first slot="1">{ page => (
+        <section>
+            <h1>This is the first page</h1>
+            { page.data.map(post => (
+                <article>
+                    <h2>{post.id} - {post.title}</h2>
+                    <p>{post.body}</p>
+                </article>
+            ))}
+        </section>
+    )}</first>
+    { page => (
+        <section>
+            { page.data.map(post => (
+                <article>
+                    <h2>{post.id} - {post.title}</h2>
+                    <p>{post.body}</p>
+                </article>
+            ))}
+        </section>
+    )}
+</Paginate>
+```
+
+### Render error slot if page doesn't exist
+
+Render an error page if trying to access a page number larger than the total number of pages
+
+```tsx
+---
+const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
+    .then(response => response.json())
+---
+<Paginate data={posts} size="10" page={Astro.params.page}>
+    { page => (
+        <section>
+            { page.data.map(post => (
+                <article>
+                    <h2>{post.id} - {post.title}</h2>
+                    <p>{post.body}</p>
+                </article>
+            ))}
+        </section>
+    )}
+    <section slot="error">
+        <p>This page does not exist</p>
+    </section>
 </Paginate>
 ```
