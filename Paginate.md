@@ -74,7 +74,7 @@ Default for render for page
 
 ### `error`
 
-This slot is rendered if the page number is larger than the total number of pages **Example**: trying to access page `11` when there are only `10` pages
+This slot is rendered if the `page` prop is not a number or if its larger than the total number of pages **Example**: trying to access page `11` when there are only `10` pages
 
 ### `[number]`
 
