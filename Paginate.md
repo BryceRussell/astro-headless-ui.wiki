@@ -1,7 +1,5 @@
 This is the SSR component version of Astro's SSG [`paginate()`](https://docs.astro.build/en/reference/api-reference/#paginate) method
 
-**Note**: Paginating an index requires a rest route ([`[...page].astro`](https://docs.astro.build/en/core-concepts/routing/#rest-parameters))
-
 **Features**:
 
 - Paginate an array of data
@@ -124,6 +122,7 @@ interface Page {
 Easily add page navigation to your page using the `<Pagination>` component
 
 ```tsx
+// 'src/pages/posts/[page].astro'
 ---
 const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
     .then(response => response.json())
@@ -154,6 +153,7 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
 Target a page for alternative render by using the page number as a named slot
 
 ```tsx
+// 'src/pages/posts/[page].astro'
 ---
 const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
     .then(response => response.json())
@@ -188,6 +188,7 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
 Render an error page if trying to access a page number larger than the total number of pages
 
 ```tsx
+// 'src/pages/posts/[page].astro'
 ---
 const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
     .then(response => response.json())
@@ -202,6 +203,42 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
                 </article>
             ))}
         </section>
+    )}
+    <section slot="error">
+        <p>This page does not exist</p>
+    </section>
+</Paginate>
+```
+
+### Paginate with an index
+
+To paginate with an index add the `<Paginate>` component to the index (`index.astro`) of your dynamic `[page].astro` route
+
+If using the `<Pagination>` component for navigation you must pass the `index` prop
+
+```tsx
+// 'src/pages/posts/index.astro' and 'src/pages/posts/[page].astro'
+---
+const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
+    .then(response => response.json())
+---
+<Paginate data={posts} size="10" page={Astro.params.page}>
+    { page => (
+        <section>
+            { page.data.map(post => (
+                <article>
+                    <h2>{post.id} - {post.title}</h2>
+                    <p>{post.body}</p>
+                </article>
+            ))}
+        </section>
+        <nav>
+            <Pagination index url="/posts" total={page.last} current={page.current}>
+                <active slot="active">{page => <span>{page.number}</span>}</active>
+                <span slot="disabled">...</span>
+                {page => <a href={page.href}>{page.number}</a>}
+            </Pagination>
+        </nav>
     )}
     <section slot="error">
         <p>This page does not exist</p>
