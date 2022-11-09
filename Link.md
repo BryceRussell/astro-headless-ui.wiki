@@ -3,7 +3,7 @@ An anchor `a` element that changes when active (`href` matches `Astro.url.pathna
 **Features**:
 
 - Add text to link using prop
-- Change element's attributes if active
+- Pass attributes if active
 - Define an alternative render if link is active using the `active` slot
 - **New**: Added `mode` prop to control how active attributes are passed to a link
 
