@@ -5,6 +5,7 @@ An anchor `a` element that changes when active (`href` matches `Astro.url.pathna
 - Add text to link using prop
 - Change element's attributes if active
 - Define an alternative render if link is active using the `active` slot
+- **New**: Added `mode` prop to control how active attributes are passed to a link
 
 **Example**:
 
@@ -12,24 +13,17 @@ An anchor `a` element that changes when active (`href` matches `Astro.url.pathna
 ---
 import { Link } from 'astro-headless-ui';
 ---
-<Link href="/" active={{style:"color:red;"}}>Home</Link>
-
-{/* or */}
-
-<Link href="/">
-  Home
-  <a slot="active" href="/" style="color:red;">Home</a>
-</Link>
+<Link href="/" class="link" active={{class: " active"}}>Home</Link>
 ```
 
 **Output**:
 
 ```html
 // Default
-<a href="/">Home</a>
+<a href="/" class="link">Home</a>
 
 //Active
-<a href="/" style="color:red;">Home</a>
+<a href="/" class="link active">Home</a>
 ```
 
 
@@ -37,23 +31,30 @@ import { Link } from 'astro-headless-ui';
 
 ### `active?: HTMLAttributes<'a'>`
 
-Attributes to spread onto element if link is active
+Attributes passed to link when active
 
-**Example**:
-
-```tsx
-<Link href="/" class="link" active={{class: "link active"}}>Home</Link>
+You can also pass a `text` key inside `active` to interact with a links text when active
+```ts
+interface Active extends HTMLAttributes<'a'> {
+  text?: string;
+}
 ```
 
-### `replace?: boolean`
+### `mode?: 'join'|'spread'|'replace'`
 
-If true, only spreads the `active` attributes to the link (Replace current attributes entirely)
+**Default**: `join`
 
-If false (default), spread active attributes over the links current attributes
+Controls how the `active` prop is passed/added to a link when active
+
+`join`: Join default and active attributes together (`default[key] += active[key]`)
+
+`spread`: Spread the active attributes over default attributes (`{...default, ...active}`)
+
+`replace`: Only pass `active` attributes, all other attributes are ignored
 
 ### `text?: string`
 
-Add text to your link
+Add text to your link, useful for controlling the text of a link when active/inactive
 
 ### `...attrs?: HTMLAttributes<'a'>`
 
