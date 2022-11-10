@@ -46,7 +46,7 @@ interface Active extends HTMLAttributes<'a'> {
 
 Controls how the `active` prop is passed/added to a link when active
 
-`join`: Join default and active attributes together (`default[key] += active[key]`)
+`join`: Join default and active attributes together (`default[key] += active[key]`), the `text` key will be replaced instead of joined
 
 `spread`: Spread the active attributes over default attributes (`{...default, ...active}`)
 
