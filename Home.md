@@ -39,3 +39,10 @@ This example uses the same tag on the wrapping element as the slot name (`active
 ### [`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)
 ### [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)
 ### [`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)
+
+## To Do
+
+- Change `<Pagination>`'s `middle` prop into a `before` and `after` prop for more control
+- Fix AnimateSpriteSheet to work with rectangular grids
+- Add to AnimateSpriteSheet the ability to attach the animation to scrolling using `<ScrollProp>` 
+- Add `<DeviceMotionProps>`, `<WheelProps>`, and other helpful web API to CSS variable components
