@@ -2,6 +2,21 @@
 
 Astro Headless UI is a collection of headless components and utilities for Astro
 
+## Components
+
+**[`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
+**[`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)**
+**`<Navigation>`**
+**[`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)**
+**[`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)**
+**[`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)**
+**[`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)**
+**`<Map>`**
+**`<NoScriptProp>`**
+**`<ScrollProp>`**
+**`<MouseProp>`**
+**`<NetworkProp>`**
+
 ## Slots API
 
 Components take advantage of [Astro's slots API](https://docs.astro.build/en/core-concepts/astro-components/#slots) to give complete control over rendering
@@ -52,22 +67,6 @@ Components can pass arguments to slot functions
   {page => <a href={page.href}>{page.number}</a>}
 </Pagination>
 ```
-
-## Components
-
-
-**[`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
-**[`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)**
-**`<Navigation>`**
-**[`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)**
-**[`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)**
-**[`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)**
-**[`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)**
-**`<Map>`**
-**`<NoScriptProp>`**
-**`<ScrollProp>`**
-**`<MouseProp>`**
-**`<NetworkProp>`**
 
 ## To Do
 
