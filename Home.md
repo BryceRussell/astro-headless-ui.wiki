@@ -42,8 +42,9 @@ Components can pass arguments to slot functions
 </Pagination>
 ```
 
-**Full Example**:
+## Examples
 
+**Page navigation**:
 ```tsx
 <Pagination url="/posts" total={page.last} current={page.current}>
   <active slot="active">{page => <span>{page.number}</span>}</active>
@@ -54,15 +55,21 @@ Components can pass arguments to slot functions
 
 ## Components
 
+
+**[`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
 **[`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)**
+**`<Navigation>`**
 **[`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)**
 **[`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)**
 **[`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)**
 **[`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)**
-**[`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
+**`<Map>`**
+**`<NoScriptProp>`**
+**`<ScrollProp>`**
+**`<MouseProp>`**
+**`<NetworkProp>`**
 
 ## To Do
 
-- Write documentation for all components (6/13)
 - Add to AnimateSpriteSheet the ability to attach the animation to scrolling using `<ScrollProp>` 
-- Add `<DeviceMotionProps>`, `<WheelProps>`, and other helpful web API to CSS variable components
+- Add `<DeviceMotionProps>`, `<WheelProps>`, and other web API to CSS variable scripts
