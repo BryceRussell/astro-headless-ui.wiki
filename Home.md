@@ -43,6 +43,6 @@ This example uses the same tag on the wrapping element as the slot name (`active
 
 ## To Do
 
-- Write documentation for all components (5/13)
+- Write documentation for all components (6/13)
 - Add to AnimateSpriteSheet the ability to attach the animation to scrolling using `<ScrollProp>` 
 - Add `<DeviceMotionProps>`, `<WheelProps>`, and other helpful web API to CSS variable components
