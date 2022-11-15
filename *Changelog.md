@@ -1,6 +1,7 @@
 ## `0.11`
 
-- Add `before` and `after` prop to `<Pagination>` to give more control over which links are displayed
+- Added `before` and `after` prop to `<Pagination>` to give more control over which links are displayed
+- Added `hide` prop to `<AnimatedSpriteSheet>` as an option to hide the default animation element
 
 ## `0.10`
 
