@@ -72,6 +72,7 @@ Number of pages to display at the end
 
 Number of pages to display on either side of the current active page
 
+
 ### `index?: boolean`
 
 **Default**: `false`
