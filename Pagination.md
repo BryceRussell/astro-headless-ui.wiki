@@ -70,8 +70,19 @@ Number of pages to display at the end
 
 **Default**: `2`
 
-Number of pages to display on either side of the current active page
+Number of links to display on either side of the current active page/link
 
+### `before?: string|number`
+
+**Default**: `middle`
+
+Number of links to display on the right side of the current active page/link
+
+### `after?: string|number`
+
+**Default**: `middle`
+
+Number of links to display on the left side of the current active page/link
 
 ### `index?: boolean`
 
