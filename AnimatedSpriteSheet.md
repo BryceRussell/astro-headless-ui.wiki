@@ -20,7 +20,7 @@ Supports horizontal, vertical, and grid spritsheets
 
 **Using the animation**:
 
-To use your animation add the animation's class (`{name}-animation`) to an element
+To use the animation add the class (`{name}-animation`) to an element
 
 **Example**: 
 
@@ -71,3 +71,5 @@ Speed in `ms`
 **Default**: `false`
 
 Hide the default element created to show off animation (`<div class='{name}-animation'></div>`) so you can add the class to your own element
+
+**Note**: To use the animation add the class (`{name}-animation`) to an element
