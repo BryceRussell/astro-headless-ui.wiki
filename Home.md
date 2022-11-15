@@ -1,35 +1,55 @@
 # Introduction
 
-Astro Headless UI is a component library that gives users complete control over how their components are rendered and offers utilities to make creating websites easier
+Astro Headless UI is a collection of headless components and utilities for Astro
 
 ## Slots API
 
-This library mostly takes advantage of Astro's slot API to give complete control over how a component is rendered
+Components take advantage of [Astro's slots API](https://docs.astro.build/en/core-concepts/astro-components/#slots) to give complete control over rendering
 
-Slots can be used two different ways
-
-### Slot
+### Named Slots
 
 Pass an element to a slot using the `slot` attribute
 
 ```html
-<a slot="active" href="#">Link</a>
+<Rating total="5" active="2.5">
+    <Icon slot="active" name="codicon:star-full"></Icon>
+    <Icon slot="half" name="codicon:star-half"></Icon>
+    <Icon slot="disabled" name="codicon:star-empty"></Icon>
+</Rating>
 ```
 
-### Slot Function
+### Slot Functions
 
-Use arguments passed by the component in a function to create a template for rendering
-
-Slot functions must be wrapped in an fragment like element with the `slot` attribute to be passed correctly, these elements do not get rendered and are only required to pass the function into the slot 
+Components can pass arguments to slot functions
 
 **Example**:
 
-This example uses the same tag on the wrapping element as the slot name (`active`) for semantics but this tag can be any lowercase string ('fragment', 'link', 'f', 'a', etc) and does not get rendered in the final output
+```tsx
+<Pagination>
+  {page => <a href={page.href}>{page.number}</a>}
+</Pagination>
+```
+
+**Note**: To pass a slot function to a named slot the function must be wrapped in a valid HTML element and a `slot` attribute, this 'wrapper' element does not get rendered in the final output.
+
+**Example**:
 
 ```tsx
-<active slot="active">
-    {link => <a href={link.href}>{link.text}</a>}
-</active>
+<Pagination>
+  <active slot="active">
+    {page => <a href={page.href}>{page.number}</a>}
+  </active>
+</Pagination>
+```
+
+**Full Example**:
+
+```tsx
+<Pagination url="/posts" total={page.last} current={page.current}>
+  <active slot="active">{page => <span>{page.number}</span>}</active>
+  <span slot="disabled">...</span>
+  {page => <a href={page.href}>{page.number}</a>}
+</Pagination>
 ```
 
 ## Components
