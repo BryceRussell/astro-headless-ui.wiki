@@ -43,6 +43,5 @@ This example uses the same tag on the wrapping element as the slot name (`active
 ## To Do
 
 - Write documentation for all components (5/13)
-- Change `<Pagination>`'s `middle` prop into a `before` and `after` prop for more control
 - Add to AnimateSpriteSheet the ability to attach the animation to scrolling using `<ScrollProp>` 
 - Add `<DeviceMotionProps>`, `<WheelProps>`, and other helpful web API to CSS variable components
