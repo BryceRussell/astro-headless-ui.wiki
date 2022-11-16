@@ -1,4 +1,4 @@
-CSS stylesheet template for animating spritesheets using `keyframe` animations
+CSS stylesheet template for animating spritesheets using keyframe animations
 
 Supports horizontal, vertical, and grid spritsheets
 
