@@ -5,11 +5,11 @@
 ## `0.11`
 
 - Added [`before`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#before-stringnumber) and [`after`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#after-stringnumber) prop to [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination) to give more control over which links are displayed
-- Added `hide` prop to [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) as an option to hide the default animation element
+- Added [`hide`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet#hide-boolean) prop to [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) as an option to hide the default animation element
 
 ## `0.10`
 
-- Fixed [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet#hide-boolean), all spritesheet orientations should now work (`horizontal`, `vertical`, and `grids`)
+- Fixed [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet), all spritesheet orientations should now work (`horizontal`, `vertical`, and `grids`)
 
 ## `0.09`
 
