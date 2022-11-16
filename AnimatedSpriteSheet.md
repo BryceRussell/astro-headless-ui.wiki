@@ -70,6 +70,6 @@ Speed in `ms`
 
 **Default**: `false`
 
-Hide the default animation element (`<div class="{name}-animation'></div>")
+Hide the default animation element (`<div class="{name}-animation"></div>`)
 
 **Note**: To use the animation add the class (`{name}-animation`) to an element
