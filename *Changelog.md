@@ -4,16 +4,16 @@
 
 ## `0.11`
 
-- Added `before` and `after` prop to `<Pagination>` to give more control over which links are displayed
-- Added `hide` prop to `<AnimatedSpriteSheet>` as an option to hide the default animation element
+- Added [`before`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#before-stringnumber) and [`after`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#after-stringnumber) prop to [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination) to give more control over which links are displayed
+- Added `hide` prop to [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) as an option to hide the default animation element
 
 ## `0.10`
 
-- Fixed `<AnimatedSpriteSheet>`, all spritesheet orientations should now work (`horizontal`, `vertical`, and `grids`)
+- Fixed [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet#hide-boolean), all spritesheet orientations should now work (`horizontal`, `vertical`, and `grids`)
 
 ## `0.09`
 
-- Added `<AnimatedSpriteSheet>`, a CSS stylesheet template for animating spritesheets using CSS `keyframe` animations
+- Added [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet), a CSS stylesheet template for animating spritesheets using CSS `keyframe` animations
 - Refactor `<Map>` component
   - Data is now passed like this: `<Map {...array}>`
   - Ditch prop abstraction of `Array.prototype` methods like `reverse` and `filter` in favor of using `.` dot notation when passing array
