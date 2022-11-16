@@ -92,7 +92,9 @@ Passed to all objects inside the `links` prop
 
 ## Slot Arguments
 
-All slots have access to a `link` argument for defining rendering templates to override the default `<Link>` default
+All slots have access to a `link` argument for defining rendering templates
+
+Defining a rendering template using slots overrides the default [`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link) render
 
 ```tsx
 <Navigation {...basicLinks}>
