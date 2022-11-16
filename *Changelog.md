@@ -1,3 +1,7 @@
+## `0.12`
+
+- Added [`defaults`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation#defaults-linkprops) prop to [`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)
+
 ## `0.11`
 
 - Added `before` and `after` prop to `<Pagination>` to give more control over which links are displayed
