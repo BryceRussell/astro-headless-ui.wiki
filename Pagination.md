@@ -88,21 +88,25 @@ Number of links to display on the left side of the current active page/link
 
 **Default**: `false`
 
-The first link will link to the index of `url` (`${url}/`) instead of first page (`${url}/1`)
+`true`: The first page link will link to the index of `url` (`{url}/`) 
+
+`false`: The first page link will link to the first page (`{url}/1`)
 
 ### `commas?: boolean`
 
 **Default**: `true`
 
-Uses commas in page numbers if true, use false for a number instead of a string
+`true`: Returns page number as a string number formatted with commas
+
+`false`: return the page number as a number
 
 ### `collapse?: boolean`
 
 **Default**: `true`
 
-Collapses navigation, only the pages defined using the `start`, `current`, `middle`, and `end` props will be shown
+`true`: Collapse the navigation, only the page links defined using the `start`, `current`, `middle`, `before`, `after` and `end` props will be shown
 
-If false a link element will appear for every page number in the total
+`false`: Stops navigation from collapsing, a page link will be created for every single page number
 
 ## Slot Arguments
 
