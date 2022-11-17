@@ -72,17 +72,23 @@ Number of pages to display at the end
 
 Number of links to display on either side of the current active page/link
 
+**Note**: Can not be used with `before` and `after`
+
 ### `before?: string|number`
 
 **Default**: `middle`
 
 Number of links to display on the right side of the current active page/link
 
+**Note**: Can not be used with `middle`
+
 ### `after?: string|number`
 
 **Default**: `middle`
 
 Number of links to display on the left side of the current active page/link
+
+**Note**: Can not be used with `middle`
 
 ### `index?: boolean`
 
