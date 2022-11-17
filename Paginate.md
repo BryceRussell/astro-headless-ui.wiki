@@ -1,5 +1,7 @@
 This is the SSR component version of Astro's SSG [`paginate()`](https://docs.astro.build/en/reference/api-reference/#paginate) method
 
+**Note**: paginating an index requires a rest route ([`[...page]`](https://docs.astro.build/en/core-concepts/routing/#rest-parameters))
+
 **Features**:
 
 - Paginate an array of data
@@ -9,6 +11,8 @@ This is the SSR component version of Astro's SSG [`paginate()`](https://docs.ast
 - **New**: Render an 'error' page using the `error` slot if a page number that doesn't exist is accessed
 
 **Example**:
+
+[Stackblitz example](https://stackblitz.com/edit/github-pot44t-dmheae?file=src%2Fpages%2F[...page].astro)
 
 ```tsx
 ---
@@ -245,3 +249,9 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
     </section>
 </Paginate>
 ```
+
+### Stackblitz Example
+
+This example shows how to setup page navigation and paginate include the index in pagination
+
+[Stackblitz Example](https://stackblitz.com/edit/github-pot44t-dmheae?file=src%2Fpages%2F[...page].astro) 
