@@ -110,6 +110,25 @@ Collapses navigation, only the pages defined using the `start`, `current`, `midd
 
 If false a link element will appear for every page number in the total
 
+## Slot Arguments
+
+All slots have access to a `page` argument to use when defining templates for your link elements
+
+```tsx
+<Pagination>
+    {page => <a href={page.href}>{page.number}</a>}
+</Pagination>
+```
+
+```ts
+interface page {
+    number: string | number; // Number of page
+    href: string; // href to page
+    // What type of link the page is
+    slot: 'link'|'first'|'disabled'|'before'|'active'|'after'|'last';
+}
+```
+
 ## Slots
 
 **Example**:
@@ -163,22 +182,3 @@ Targets the links after the `active` link
 ### `last`
 
 Targets the last link
-
-## Slot Arguments
-
-All slots have access to a `page` argument to use when defining templates for your link elements
-
-```tsx
-<Pagination>
-    {page => <a href={page.href}>{page.number}</a>}
-</Pagination>
-```
-
-```ts
-interface page {
-    number: string | number; // Number of page
-    href: string; // href to page
-    // What type of link the page is
-    slot: 'link'|'first'|'disabled'|'before'|'active'|'after'|'last';
-}
-```
