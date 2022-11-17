@@ -29,16 +29,15 @@ import { Link } from 'astro-headless-ui';
 
 ## Props
 
-### `active?: HTMLAttributes<'a'>`
+### `active?: Active`
 
-Attributes passed to link when active
-
-You can also pass a `text` key inside `active` to interact with a links text when active
 ```ts
 interface Active extends HTMLAttributes<'a'> {
-  text?: string;
+    text?: string;
 }
 ```
+
+Attributes passed to link when active, can also change the text of a link if active
 
 ### `mode?: 'join'|'spread'|'replace'`
 
