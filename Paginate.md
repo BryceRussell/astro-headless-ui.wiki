@@ -1,7 +1,5 @@
 This is the SSR component version of Astro's SSG [`paginate()`](https://docs.astro.build/en/reference/api-reference/#paginate) method
 
-**Note**: paginating an index requires a rest route ([`[...page]`](https://docs.astro.build/en/core-concepts/routing/#rest-parameters))
-
 **Features**:
 
 - Paginate an array of data
@@ -216,12 +214,12 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
 
 ### Paginate with an index
 
-To paginate with an index add the `<Paginate>` component to the index (`index.astro`) of your dynamic `[page].astro` route
+To paginate with an index you must use a rest route [`[...page]`](https://docs.astro.build/en/core-concepts/routing/#rest-parameters) or add the pagination to both your dynamic route and index (`index.astro` and `[page].astro`)
 
-If using the `<Pagination>` component for navigation you must pass the `index` prop
+If using the `<Pagination>` component for navigation you must also pass the `index` prop
 
 ```tsx
-// 'src/pages/posts/index.astro' and 'src/pages/posts/[page].astro'
+// 'src/pages/posts/[...page].astro'
 ---
 const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
     .then(response => response.json())
