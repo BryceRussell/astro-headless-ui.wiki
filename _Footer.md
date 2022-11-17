@@ -1,1 +1,1 @@
-[Back to Home](https://github.com/BryceRussell/astro-headless-ui/wiki)
+[Back to Home](https://github.com/BryceRussell/astro-headless-ui/wiki) | [Changelog](https://github.com/BryceRussell/astro-headless-ui/wiki/*Changelog)
