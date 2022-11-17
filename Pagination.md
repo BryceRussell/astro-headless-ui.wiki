@@ -70,6 +70,8 @@ Number of pages to display at the end
 
 Number of links to display on either side of the current active page/link
 
+This prop is just an easier way of setting `before` and `after` to the same value
+
 ### `before?: string|number`
 
 **Default**: `middle`
