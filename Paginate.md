@@ -58,6 +58,30 @@ Page number of page to display/render
 </Paginate>
 ```
 
+## Slot Arguments
+
+All slots are passed a `page` argument
+
+```ts
+interface Page {
+    data: any[]; // Array of data for the current page
+    start: number; // Index of first item on current page
+    end: number; // Index of last item on current page
+    size: number; // How many items per-page
+    total: number; // The total number of items across all pages
+    current: number; // The current page number, starting with 1
+    last: number; // The total number of pages
+}
+```
+
+```tsx
+<Paginate>
+    {page => (
+        ...
+    )}
+</Paginate>
+```
+
 ## Slots
 
 ### `default`
@@ -87,30 +111,6 @@ In this example the first page of the pagination is completely replaced with a s
     <first slot="1">{() => <h1>First Page</h1>}</first>
     {page => (
       ...
-    )}
-</Paginate>
-```
-
-## Slot Arguments
-
-All slots are passed a `page` argument
-
-```ts
-interface Page {
-    data: any[]; // Array of data for the current page
-    start: number; // Index of first item on current page
-    end: number; // Index of last item on current page
-    size: number; // How many items per-page
-    total: number; // The total number of items across all pages
-    current: number; // The current page number, starting with 1
-    last: number; // The total number of pages
-}
-```
-
-```tsx
-<Paginate>
-    {page => (
-        ...
     )}
 </Paginate>
 ```
