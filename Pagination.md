@@ -151,7 +151,7 @@ interface page {
 
 ### `default`
 
-The default slot, acts as a fallback if other slots are not defined
+The default slot, acts as a fallback if no other slots are not defined
 
 ### `link`
 
@@ -163,7 +163,7 @@ Targets the first link
 
 ### `disabled`
 
-Targets the space between `first` and `before` links/slots, and the `after`and `last` links/slots. Represents the collapsed pages not included in pagination
+Targets the space between the `first` and `before` links, and the `after`and `last` links, usually looks like three dots (`...`). Represents the collapsed pages not included in pagination
 
 ### `before`
 
