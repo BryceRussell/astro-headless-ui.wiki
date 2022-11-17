@@ -2,7 +2,9 @@ Hierarchical link navigation of a URL
 
 **Example**:
 
-Without customization
+Default render without using slot customization
+
+![Breadcrumb example 1](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/breadcrumb/example-1.PNG)
 
 ```tsx
 // "src/pages/blog/categories/javascript/tutorial"
@@ -15,8 +17,6 @@ import { Breadcrumb } from 'astro-headless-ui';
 ```
 
 **Output**:
-
-![Breadcrumb example 1](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/breadcrumb/example-1.PNG)
 
 ```html
 <nav>
