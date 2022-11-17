@@ -62,6 +62,21 @@ All other props are spread onto the link element as attributes
 
 ## Slots
 
+### `default`
+
+Slot text/elements between your link
+
+**Example**:
+
+```tsx
+<Link href="/">Home</link>
+```
+
+**Output**:
+```html
+<a href="/">Home</a>
+```
+
 ### `active`
 
 This slot replaces the link entirely with itself if the link is active
