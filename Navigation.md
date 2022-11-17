@@ -43,40 +43,41 @@ const links = {
 
 ## Props
 
-**Types**:
+### `links: Link[]`
 
-```ts
-interface ActiveProps extends HTMLAttributes<'a'> {
-    text?: string;
-}
-
-interface LinkProps extends HTMLAttributes<'a'> {
+```tsx
+interface Link extends HTMLAttributes<'a'> {
     text?: string;
     active?: ActiveProps;
     mode?: 'join'|'spread'|'replace';
 }
-
-export interface Props {
-    links: LinkProps[], // Array of Link objects to create navigation from
-    defaults?: LinkProps,
-    active?: ActiveProps, // Global active attributes (Applies to all elements)
-    mode?: 'join'|'spread'|'replace';
-}
 ```
-
-### `links: LinkProps[]`
 
 By default this prop takes an array of [`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link) prop objects, each object is spread onto a new [`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link) component
 
 If customizing this component using slots this can be an array of anything, array items are passed as an argument to slot functions
 
-### `defaults?: LinkProps`
+### `defaults?: Link`
+
+```tsx
+interface Link extends HTMLAttributes<'a'> {
+    text?: string;
+    active?: ActiveProps;
+    mode?: 'join'|'spread'|'replace';
+}
+```
 
 Define a global prop object (avoid defining the same prop multiple times inside `links`)
 
 Passes props to every object inside the `links` prop
 
-### `active?: ActiveProps`
+### `active?: Active`
+
+```ts
+interface Active extends HTMLAttributes<'a'> {
+    text?: string;
+}
+```
 
 Define a global [`active`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#active-htmlattributesa) prop (avoid defining [`active`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#active-htmlattributesa) multiple times inside `links`)
 
