@@ -1,8 +1,10 @@
 Link navigation for paginated routes
 
-**Note**: This is component is generated server side for paginated routes like `/posts/1`, `/posts/2`, `/posts/3`, its does NOT work for client side pagination
+**Note**: This is component is generated server side for paginated routes like `/posts/1`, `/posts/2`, `/posts/3`. This component does not work for client side pagination
 
 **Example**:
+
+![pagination example](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/pagination/example-2.PNG)
 
 ```tsx
 ---
@@ -16,10 +18,6 @@ import { Pagination } from 'astro-headless-ui';
     </Pagination>
 </nav>
 ```
-
-**Output**:
-
-![advanced pagination example](https://raw.githubusercontent.com/BryceRussell/astro-bryceguy/master/packages/pagination/examples/advanced.PNG)
 
 ```html
 <nav style="display:flex;gap:4px;">
