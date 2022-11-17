@@ -1,3 +1,7 @@
+## `0.13`
+
+- Added ability to [target page number](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination/_edit#number) for alternative render inside [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)
+using slots
 ## `0.12`
 
 - Added [`defaults`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation#defaults-linkprops) prop to [`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)
