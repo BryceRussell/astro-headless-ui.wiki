@@ -65,6 +65,24 @@ Number of links to display at the start of the breadcrumb if the `collapse` prop
 
 Number of links to display at the end of the breadcrumb if the `collapse` prop is `true`.
 
+## Slot Arguments
+
+All slots have access to a `link` argument to use when defining templates for your link elements
+
+```tsx
+<Breadcrumb>
+    {link => <a href={link.href}>{link.text}</a>}
+</Breadcrumb>
+```
+
+```ts
+interface link {
+    slug: string;
+    href: string;
+    text: string;
+}
+```
+
 ## Slots
 
 Slots allow you to tweak how you want your component to be rendered
@@ -106,21 +124,3 @@ Use a number as a slot to target the link rendering index.
 Target a link using the last slug in its path.
 
 **Example**: a link with `href="/posts/javascript"` can be targeted using the slug `javascript`
-
-## Slot Arguments
-
-All slots have access to a `link` argument to use when defining templates for your link elements
-
-```tsx
-<Breadcrumb>
-    {link => <a href={link.href}>{link.text}</a>}
-</Breadcrumb>
-```
-
-```ts
-interface link {
-    slug: string;
-    href: string;
-    text: string;
-}
-```
