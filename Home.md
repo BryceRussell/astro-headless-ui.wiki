@@ -37,17 +37,15 @@ Pass an element to a slot using the `slot` attribute
 
 Components can pass arguments to slot functions
 
-**Example**:
-
 ```tsx
 <Pagination>
   {page => <a href={page.href}>{page.number}</a>}
 </Pagination>
 ```
 
-**Note**: To pass a slot function to a named slot the function must be wrapped in a valid HTML element and a `slot` attribute, this 'wrapper' element does not get rendered in the final output.
+### Named Slot Functions
 
-**Example**:
+To pass a slot function to a named slot the function must be wrapped in a valid HTML element and a `slot` attribute, this 'wrapper' element does not get rendered in the final output.
 
 ```tsx
 <Pagination>
@@ -60,12 +58,43 @@ Components can pass arguments to slot functions
 ## Examples
 
 **Page navigation**:
+
+![pagination example](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/pagination/example-1.PNG)
+
 ```tsx
-<Pagination url="/posts" total={page.last} current={page.current}>
-  <active slot="active">{page => <span>{page.number}</span>}</active>
-  <span slot="disabled">...</span>
-  {page => <a href={page.href}>{page.number}</a>}
-</Pagination>
+// src/pages/posts/[...page].astro
+---
+import { Pagination } from 'astro-headless-ui';
+
+export async function getStaticPaths({ paginate }) {
+  const posts = await fetch('https://jsonplaceholder.typicode.com/posts').then(response => response.json())
+  return paginate(posts , { pageSize: 10 })  
+}
+
+const { page } = Astro.props
+---
+
+<nav style="display:flex;gap:.25rem;">
+  <Pagination index url="/posts" total={page.last} current={page.current}>
+    <active slot="active">{page => <span>{page.number}</span>}</active>
+    <span slot="disabled">...</span>
+    {page => <a href={page.href}>{page.number}</a>}
+  </Pagination>
+</nav>
+```
+
+```html
+<nav style="display:flex;gap:0.25rem;">
+    <a href="/posts/">1</a>
+    <a href="/posts/2">2</a>
+    <span>...</span>
+    <a href="/posts/4">4</a>
+    <span>5</span>
+    <a href="/posts/6">6</a>
+    <span>...</span>
+    <a href="/posts/9">9</a>
+    <a href="/posts/10">10</a>
+</nav>
 ```
 
 ## To Do
