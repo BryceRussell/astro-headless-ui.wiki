@@ -180,3 +180,13 @@ Targets the links after the `active` link
 ### `last`
 
 Targets the last link
+
+### `[number]`
+
+Target any page number
+
+```tsx
+<Pagination>
+  <span slot="2">This is the second page's link</span>
+</Pagination>
+```
