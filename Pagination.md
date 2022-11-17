@@ -98,7 +98,7 @@ Number of links to display on the left side of the current active page/link
 
 `true`: Returns page number as a string number formatted with commas
 
-`false`: return the page number as a number
+`false`: Return the page number as a number
 
 ### `collapse?: boolean`
 
