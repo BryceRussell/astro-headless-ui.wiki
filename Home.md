@@ -142,8 +142,3 @@ const { page } = Astro.props
     <a href="/posts/10">10</a>
 </nav>
 ```
-
-## To Do
-
-- Add to AnimateSpriteSheet the ability to attach the animation to scrolling using `<ScrollProp>` 
-- Add `<DeviceMotionProps>`, `<WheelProps>`, and other web API to CSS variable scripts
