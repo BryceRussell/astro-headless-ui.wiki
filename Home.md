@@ -62,11 +62,29 @@ To pass a slot function to a named slot the function must be wrapped in a valid 
 ![Example of a star rating for products](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/rating/example-1.PNG)
 
 ```tsx
+---
+import { Rating } from 'astro-headless-ui';
+import { Icon } from 'astro-icon';
+---
 <Rating total="5" active="2.5">
     <Icon slot="active" name="codicon:star-full"></Icon>
     <Icon slot="half" name="codicon:star-half"></Icon>
     <Icon slot="disabled" name="codicon:star-empty"></Icon>
 </Rating>
+```
+
+**Breadcrumb**:
+
+![Breadcrumb example 1](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/breadcrumb/example-1.PNG)
+
+```tsx
+// "src/pages/blog/categories/javascript/tutorial"
+---
+import { Breadcrumb } from 'astro-headless-ui';
+---
+<nav>
+    <Breadcrumb />
+</nav>
 ```
 
 **Page navigation**:
