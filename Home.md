@@ -25,7 +25,7 @@ Components take advantage of [Astro's slots API](https://docs.astro.build/en/cor
 
 Pass an element to a slot using the `slot` attribute
 
-```html
+```tsx
 <Rating total="5" active="2.5">
     <Icon slot="active" name="codicon:star-full"></Icon>
     <Icon slot="half" name="codicon:star-half"></Icon>
@@ -56,6 +56,18 @@ To pass a slot function to a named slot the function must be wrapped in a valid 
 ```
 
 ## Examples
+
+**Product Rating**:
+
+![Example of a star rating for products](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/rating/example-1.PNG)
+
+```tsx
+<Rating total="5" active="2.5">
+    <Icon slot="active" name="codicon:star-full"></Icon>
+    <Icon slot="half" name="codicon:star-half"></Icon>
+    <Icon slot="disabled" name="codicon:star-empty"></Icon>
+</Rating>
+```
 
 **Page navigation**:
 
