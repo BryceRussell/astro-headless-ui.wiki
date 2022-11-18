@@ -97,7 +97,7 @@ Slots allow you to tweak how you want your component to be rendered
 <Breadcrumb collapse>
     {url => (<a href={url.href}>{url.text}</a><span>&gt;</span>)}
     <active slot="active">{url => <span>{url.text}</span>}</active>
-    <disabled slot="disabled">{() => (<span>...</span><span>&gt;</span>)}</disabled>
+    <Fragment slot="disabled"><span>...</span><span>&gt;</span></Fragment>
 </Breadcrumb>
 ```
 
