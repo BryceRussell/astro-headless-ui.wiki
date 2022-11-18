@@ -57,6 +57,22 @@ To pass a slot function to a named slot the function must be wrapped in a valid 
 
 ## Examples
 
+**Animated Spritesheet**:
+
+![Example of a spritehseet being animated](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/animated-spritesheet/example-1.gif)
+![Spritesheet being animated in example](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/animated-spritesheet/example-2.png)
+
+```tsx
+<AnimatedSpriteSheet
+    url="/boom.png"
+    name="boom"
+    height={605}
+    width={1207}
+    cols={8}
+    rows={4}
+/>
+```
+
 **Product Rating**:
 
 ![Example of a star rating for products](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/rating/example-1.PNG)
