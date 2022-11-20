@@ -151,7 +151,7 @@ interface page {
 
 ### `default`
 
-The default slot, acts as a fallback if no other slots are not defined
+The default slot, acts as a fallback if a slot is not defined
 
 ### `link`
 
