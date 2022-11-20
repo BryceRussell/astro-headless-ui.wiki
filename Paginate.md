@@ -6,7 +6,7 @@ This is the SSR component version of Astro's SSG [`paginate()`](https://docs.ast
 - Compatible with indexes
 - Compatible with `<Pagination>` component for page navigation
 - Alternatively render a specific page using the page number as a named slot
-- **New**: Render an 'error' page using the `error` slot if a page number that doesn't exist is accessed
+- Render `error` slot if page number doesn't exist
 
 **Example**:
 
