@@ -1,3 +1,7 @@
+## `0.14`
+
+- Refactor `<NetworkProp>`
+
 ## `0.13`
 
 - Added ability to [target page number](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#number) for alternative render inside [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)
