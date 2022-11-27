@@ -1,5 +1,6 @@
 ## `0.14`
 
+- Remove trailing slashes from [`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb) [`url`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb#url-urlstring)
 - Refactor `<NetworkProp>`
 
 ## `0.13`
