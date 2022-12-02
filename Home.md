@@ -17,6 +17,8 @@ Astro Headless UI is a collection of headless components and utilities for Astro
 **`<MouseProp>`**
 **`<NetworkProp>`**
 
+**Note**: Components without documentation have not been finalized
+
 ## Slots API
 
 Components take advantage of [Astro's slots API](https://docs.astro.build/en/core-concepts/astro-components/#slots) to give complete control over rendering
