@@ -1,3 +1,7 @@
+## `0.15`
+
+- Added prototype **`<ThemeToggle>`** component
+
 ## `0.14`
 
 - Remove trailing slashes from [`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb) [`url`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb#url-urlstring)
