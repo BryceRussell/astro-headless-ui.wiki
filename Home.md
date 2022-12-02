@@ -12,6 +12,7 @@ Astro Headless UI is a collection of headless components and utilities for Astro
 **[`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)**
 **[`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)**
 **`<Map>`**
+**`<ThemeToggle>`**
 **`<NoScriptProp>`**
 **`<ScrollProp>`**
 **`<MouseProp>`**
