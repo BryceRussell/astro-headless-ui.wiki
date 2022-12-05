@@ -1,6 +1,7 @@
 ## `0.15`
 
-- Added prototype **`<ThemeToggle>`** component
+- Added **`<ThemeToggle>`**, button that toggles 'dark' class on body, persistent using `sessionStorage`, detects system preference changes using `window.watchMedia()`
+- Added **`<ThemeIcon>`**, animated icon switch on theme change, animated icon display that shows an icon related to the current theme
 
 ## `0.14`
 
