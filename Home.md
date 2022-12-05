@@ -5,6 +5,7 @@ Astro Headless UI is a collection of headless components and utilities for Astro
 ## Components
 
 **[`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
+**`<ThemeIcon>`**
 **[`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)**
 **[`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)**
 **[`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)**
