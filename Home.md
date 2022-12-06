@@ -4,8 +4,21 @@ Astro Headless UI is a collection of headless components and utilities for Astro
 
 ## Components
 
+This library contains four components types, each type implements a different headless pattern
+
+**Note**: Components without documentation have not been finalized
+
+### Style Component
+
+HTML Element with an attached stylesheet
+
 **[`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
 **`<ThemeIcon>`**
+
+### Component
+
+HTML Element generator, mostly takes advantage of Astro's slot API
+
 **[`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)**
 **[`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)**
 **[`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)**
@@ -13,13 +26,21 @@ Astro Headless UI is a collection of headless components and utilities for Astro
 **[`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)**
 **[`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)**
 **`<Map>`**
+
+### Client Component
+
+Interactive HTML Element using vanilla js
+
 **`<ThemeToggle>`**
+
+### Client Script
+
+A client script that is does not include any HTML
+
 **`<NoScriptProp>`**
 **`<ScrollProp>`**
 **`<MouseProp>`**
 **`<NetworkProp>`**
-
-**Note**: Components without documentation have not been finalized
 
 ## Slots API
 
