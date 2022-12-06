@@ -1,7 +1,11 @@
+## `0.16`
+
+- Refactor [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) and `<ThemeToggle>` into new consistent pattern for all style components
+
 ## `0.15`
 
-- Added **`<ThemeToggle>`**, button that toggles 'dark' class on body, persistent using `sessionStorage`, detects system preference changes using `window.watchMedia()`
-- Added **`<ThemeIcon>`**, animated icon switch on theme change, animated icon display that shows an icon related to the current theme
+- Added `<ThemeToggle>`, button that toggles 'dark' class on body, persistent using `sessionStorage`, detects system preference changes using `window.watchMedia()`
+- Added `<ThemeIcon>`, animated icon switch on theme change, animated icon display that shows an icon related to the current theme
 
 ## `0.14`
 
