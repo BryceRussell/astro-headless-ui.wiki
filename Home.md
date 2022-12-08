@@ -1,12 +1,12 @@
 # Introduction
 
+**Currently WIP**
+
 Astro Headless UI is a collection of headless components and utilities for Astro
 
 ## Components
 
 This library contains four components types, each type implements a different headless pattern
-
-**Note**: Components without documentation have not been finalized
 
 ### Style Component
 
