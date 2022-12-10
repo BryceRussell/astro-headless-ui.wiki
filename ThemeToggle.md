@@ -96,8 +96,8 @@ Add this to pages where the theme should persist without any visible toggle butt
 Use the `dark` prop to apply theme class to selector when system preference (`prefers-color-scheme`) is dark, can only be applied to one theme per `selector`
 
 ```jsx
-<ThemeToggle dark></ThemeToggle>
-<ThemeToggle theme="blue"></ThemeToggle>
+<ThemeToggle dark>This theme will toggle is system preference is dark</ThemeToggle>
+<ThemeToggle theme="blue">This theme will only toggle if the button is clicked</ThemeToggle>
 ```
 
 ### Scope themes using selector
