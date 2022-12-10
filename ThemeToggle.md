@@ -53,6 +53,14 @@ import { ThemeToggle } from 'astro-headless-ui';
 
 A `document.querySelector()` string used to select what element the `theme` is added to, if undefined script defaults to `document.body`
 
+### `scope?: string`
+
+**Default**: `hashId(selector)`
+
+Only used in advanced cases, recommended to use default
+
+This prop is used to groups themes together, all `<ThemeToggle>`s that share the same `selector` must also share the same `scope`. This value is used to create `sessionStorage` keys and declare toggle functions
+
 ### `theme?: string`
 
 **Default**: `dark`
@@ -81,6 +89,15 @@ Add this to pages where the theme should persist without any visible toggle butt
 
 ```jsx
 <ThemeToggle hide />
+```
+
+### Listen to system theme preference changes
+
+Use the `dark` prop to apply theme class to selector when system preference (`prefers-color-scheme`) is dark, can only be applied to one theme per `selector`
+
+```jsx
+<ThemeToggle dark></ThemeToggle>
+<ThemeToggle theme="blue"></ThemeToggle>
 ```
 
 ### Scope themes using selector
