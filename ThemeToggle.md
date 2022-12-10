@@ -59,7 +59,7 @@ A `document.querySelector()` string used to select what element the `theme` is a
 
 Only used in advanced cases, recommended to use default
 
-This prop is used to groups themes together, all `<ThemeToggle>`s that share the same `selector` must also share the same `scope`. This value is used to create `sessionStorage` keys and declare toggle functions
+This prop is used to groups themes together, all `<ThemeToggle>`s that share the same `selector` must also share the same `scope`. This value is used to create `sessionStorage` keys and declare toggle functions, only suggested to change if you want to control over key/function names
 
 ### `theme?: string`
 
