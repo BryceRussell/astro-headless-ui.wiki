@@ -1,6 +1,6 @@
 An advanced multi theme toggle button / theme managment script
 
-The easiest way to use this component is in a component that is shared across all pages like a navbar or footer
+The easiest way to use this component is in a component that is shared across all pages like a layout, navbar, footer, etc
 
 > **Note**: If your website only needs a light(default) and dark theme then try out the much smaller and simpler [`<DarkThemeToggle>`](/BryceRussell/astro-headless-ui/wiki/DarkThemeToggle) component 
 
