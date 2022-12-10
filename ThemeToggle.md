@@ -93,7 +93,7 @@ Add this to pages where the theme should persist without any visible toggle butt
 
 ### Listen to system theme preference changes
 
-Use the `dark` prop to apply theme class to selector when system preference (`prefers-color-scheme`) is dark, can only be applied to one theme per `selector`
+Use the `dark` prop on a theme to for it to detect dark theme preference, can only be used on one `<ThemeToggle>` per `selector`
 
 ```jsx
 <ThemeToggle dark>This theme will toggle if prefers-color-scheme is dark</ThemeToggle>
