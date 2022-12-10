@@ -96,15 +96,15 @@ Add this to pages where the theme should persist without any visible toggle butt
 Use the `dark` prop to apply theme class to selector when system preference (`prefers-color-scheme`) is dark, can only be applied to one theme per `selector`
 
 ```jsx
-<ThemeToggle dark>This theme will toggle is system preference is dark</ThemeToggle>
-<ThemeToggle theme="blue">This theme will only toggle if the button is clicked</ThemeToggle>
+<ThemeToggle dark>This theme will toggle if prefers-color-scheme is dark</ThemeToggle>
+<ThemeToggle theme="blue">This theme will only toggle if this button is clicked</ThemeToggle>
 ```
 
 ### Scope themes using selector
 
 Themes can be added to any element on the page using the `selector` prop, this example adds 4 theme options to only the footer
  
-```
+```jsx
 <ThemeToggle selector="footer">Toggle Dark Footer Theme</ThemeToggle>
 <ThemeToggle selector="footer" theme="blue" dark>Toggle Blue Footer Theme</ThemeToggle>
 <ThemeToggle selector="footer" theme="green">Toggle Green Footer Theme</ThemeToggle>
