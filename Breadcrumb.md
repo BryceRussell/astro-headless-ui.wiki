@@ -1,10 +1,10 @@
 Hierarchical link navigation of a URL
 
-**Example**:
-
-Default render without using slot customization
+## How to use
 
 ![Breadcrumb example 1](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/breadcrumb/example-1.PNG)
+
+> **Note**: This is the default render without using slot customization
 
 ```tsx
 // "src/pages/blog/categories/javascript/tutorial"
