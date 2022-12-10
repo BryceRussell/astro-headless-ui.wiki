@@ -1,4 +1,4 @@
-An advanced theme toggle button / theme managment script
+An advanced multi theme toggle button / theme managment script
 
 The easiest way to use this component is in an element that is shared across all pages like a navbar or footer
 
