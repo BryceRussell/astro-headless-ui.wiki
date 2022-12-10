@@ -1,6 +1,8 @@
 ## `0.16`
 
-- Refactor [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) and `<ThemeToggle>` into new consistent pattern for all style components
+- Old `<ThemeToggle>` renamed `<DarkThemeToggle>`, a simpler theme toggle for websites with only light/dark
+- Refactor `<ThemeToggle>` into a more advanced multi theme script
+- Refactor [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) and `<ThemeIcon>` into new more consistent pattern for style components
 
 ## `0.15`
 
