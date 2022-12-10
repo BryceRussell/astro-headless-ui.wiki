@@ -6,8 +6,8 @@
 
 ## `0.15`
 
-- Added `<ThemeToggle>`, button that toggles 'dark' class on body, persistent using `sessionStorage`, detects system preference changes using `window.watchMedia()`
-- Added `<ThemeIcon>`, animated icon switch on theme change, animated icon display that shows an icon related to the current theme
+- Added `<ThemeToggle>` a dark mode button/script
+- Added `<ThemeIcon>`, animated icon switch on theme change, shows an icon related to the current theme
 
 ## `0.14`
 
