@@ -1,8 +1,8 @@
-An advanced theme toggle button / theme managing script
+An advanced theme toggle button / theme managment script
 
 The easiest way to use this component is in an element that is shared across all pages like a navbar or footer
 
-> **Note**: This component contains advanced theme features like scoping and defining multiple themes, if your website only needs a light(default) and dark theme then try out the much simpler `<DarkThemeToggle>` component 
+> **Note**: If your website only needs a light(default) and dark theme then try out the much smaller and simpler [`<DarkThemeToggle>`](/DarkThemeToggle) component 
 
 ## Features
 
