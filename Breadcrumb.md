@@ -5,7 +5,7 @@ Hierarchical link navigation of a URL
 - Split a URL into hierarchical link navigation
 - Use slot function templates to fully customize render
 - Collapse long URLs
-- Change the name of index or remove entirely
+- Change index link text or remove entirely
 
 ## How to use
 
