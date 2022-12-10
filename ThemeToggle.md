@@ -12,7 +12,7 @@ The easiest way to use this component is in an element that is shared across all
 - Persistent using `sessionStorage`
 - Option to add system preference listener
 - Ability to hide button and keep script for persistence
-- Add `aria-label`, can override
+- Automatically add and `aria-label`, can override
 
 ## How to use
 
@@ -47,6 +47,22 @@ import { ThemeToggle } from 'astro-headless-ui';
 
 ## Props
 
+### `selector?: string`
+
+**Default**: `body`
+
+A `document.querySelector()` string used to select what element the `theme` is added to, if undefined script defaults to `document.body`
+
+### `theme?: string`
+
+**Default**: `dark`
+
+The name of the theme, added as a class to `selector`, this should be a one word lowercase string without any special characters
+
+### `dark?: boolean`
+
+If true, attaches theme to event listener for system theme preference changes. Adds `theme` as class if dark mode is true, removes all theme classes from the `selector` if dark mode is false (light mode). Can only used on one `<ThemeToggle>` per `selector`
+
 ### `hide?: boolean`
 
 Stops the button from rendering, but keeps the script. Useful for pages where the dark theme should persist without a toggle button on the page
@@ -59,12 +75,23 @@ All other props passed to this component are passed as attributes to the toggle 
 
 ## Examples
 
-### Persist theme without button
+### Persist themes without button
 
 Add this to pages where the theme should persist without any visible toggle buttons
 
 ```jsx
 <ThemeToggle hide />
+```
+
+### Scope themes using selector
+
+Themes can be added to any element on the page using the `selector` prop, this example adds 4 theme options to only the footer
+ 
+```
+<ThemeToggle selector="footer">Toggle Dark Footer Theme</ThemeToggle>
+<ThemeToggle selector="footer" theme="blue" dark>Toggle Blue Footer Theme</ThemeToggle>
+<ThemeToggle selector="footer" theme="green">Toggle Green Footer Theme</ThemeToggle>
+<ThemeToggle selector="footer" theme="red">Toggle Red Footer Theme</ThemeToggle>
 ```
 
 ### Using with `<ThemeIcon>`
