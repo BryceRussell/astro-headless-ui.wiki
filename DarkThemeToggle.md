@@ -10,6 +10,7 @@ The easiest way to use this component is in an element that is shared across all
 - Toggles the `dark` class on the body
 - Persist theme using `sessionStorage`
 - Listen to system preference changes
+- Ability to hide button and keep script for persistence
 - Add `aria-label` by default, can override
 
 ## How to use
