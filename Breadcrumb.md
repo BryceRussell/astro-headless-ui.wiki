@@ -1,5 +1,11 @@
 Hierarchical link navigation of a URL
 
+## Features 
+
+- Split a URL into hierarchical link navigation
+- Use slot function templates to fully customize render
+- Collapse long URLs
+
 ## How to use
 
 ![Breadcrumb example 1](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/breadcrumb/example-1.PNG)
