@@ -42,7 +42,9 @@ import { DarkThemeToggle } from 'astro-headless-ui';
 
 Stops the button from rendering, but keeps the script. Useful for pages where the dark theme should persist without a toggle button on the page
 
-### `...attrs?: HTMLAttributes<'button'>`
+### `...attrs`
+
+**Type**: `HTMLAttributes<'button'>`
 
 All other props passed to this component are passed as attributes to the toggle button (`id`, `class`, `style`, `aria-label`, `...`)
 
