@@ -55,7 +55,9 @@ Controls how the `active` prop is passed/added to a link when active
 
 Add text to your link, useful for controlling the text of a link when active/inactive
 
-### `...attrs?: HTMLAttributes<'a'>`
+### `...attrs`
+
+**Type**: `HTMLAttributes<'a'>`
 
 All other props are spread onto the link element as attributes
 
