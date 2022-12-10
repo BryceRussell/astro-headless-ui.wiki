@@ -7,7 +7,7 @@ Hierarchical link navigation of a URL
 > **Note**: This is the default render without using slot customization
 
 ```tsx
-// "src/pages/blog/categories/javascript/tutorial"
+// "src/pages/posts/categories/javascript/tutorial"
 ---
 import { Breadcrumb } from 'astro-headless-ui';
 ---
