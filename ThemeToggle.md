@@ -73,9 +73,13 @@ The name of the theme, added as a class to `selector`, this should be a one word
 
 ### `dark?: boolean`
 
+**Default**: `false`
+
 If true, attaches theme to event listener for system theme preference changes. Adds `theme` as class if dark mode is true, removes all theme classes from the `selector` if dark mode is false (light mode). Can only be used on one `<ThemeToggle>` per `selector`
 
 ### `hide?: boolean`
+
+**Default**: `false`
 
 Stops the button from rendering, but keeps the script. Useful for pages where the dark theme should persist without a toggle button on the page
 
