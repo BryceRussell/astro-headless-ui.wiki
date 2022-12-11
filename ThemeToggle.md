@@ -87,6 +87,13 @@ Stops the button from rendering, but keeps the script. Useful for pages where th
 
 **Type**: `HTMLAttributes<'button'>`
 
+**Default**: ```js
+{
+  onclick: `${scope}${theme}()`,
+  'aria-label': `Toggle ${theme} theme`,
+}
+```
+
 All other props passed to this component are passed as attributes to the toggle button (`id`, `class`, `style`, `aria-label`, `...`)
 
 ## Examples
