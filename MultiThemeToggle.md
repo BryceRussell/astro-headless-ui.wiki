@@ -11,7 +11,7 @@ This component is used when you want more than two themes (light/dark), it allow
 ## Features
 
 - Define what element gets themed
-- Use multiple `<ThemeToggle>` together
+- Use multiple `<MultiThemeToggle>` together
 - Scoped, theme more than one element on a page
 - Persistent using `sessionStorage`
 - Option to add system preference listener
@@ -22,12 +22,12 @@ This component is used when you want more than two themes (light/dark), it allow
 
 ```jsx
 ---
-import { ThemeToggle } from 'astro-headless-ui';
+import { MultiThemeToggle } from 'astro-headless-ui';
 ---
 
-<ThemeToggle>Toggle Dark Theme</ThemeToggle>
-<ThemeToggle theme="green">Toggle Green Theme</ThemeToggle>
-<ThemeToggle theme="blue">Toggle Blue Theme</ThemeToggle>
+<MultiThemeToggle>Toggle Dark Theme</MultiThemeToggle>
+<MultiThemeToggle theme="green">Toggle Green Theme</MultiThemeToggle>
+<MultiThemeToggle theme="blue">Toggle Blue Theme</MultiThemeToggle>
 ```
 
 **Output**:
@@ -63,7 +63,7 @@ A `document.querySelector()` string used to select what element the `theme` is a
 
 Only used in advanced cases, recommended to use default
 
-This prop is used to group themes together, all `<ThemeToggle>`s that share the same `selector` must also share the same `scope`. This value is used to create `sessionStorage` keys and declare toggle functions, only suggested to change if you want control over key/function names
+This prop is used to group themes together, all `<MultiThemeToggle>`s that share the same `selector` must also share the same `scope`. This value is used to create `sessionStorage` keys and declare toggle functions, only suggested to change if you want control over key/function names
 
 ### `theme?: string`
 
@@ -75,7 +75,7 @@ The name of the theme, added as a class to `selector`, this should be a one word
 
 **Default**: `false`
 
-If true, attaches theme to event listener for system theme preference changes. Adds `theme` as class if dark mode is true, removes all theme classes from the `selector` if dark mode is false (light mode). Can only be used on one `<ThemeToggle>` per `selector`
+If true, attaches theme to event listener for system theme preference changes. Adds `theme` as class if dark mode is true, removes all theme classes from the `selector` if dark mode is false (light mode). Can only be used on one `<MultiThemeToggle>` per `selector`
 
 ### `hide?: boolean`
 
@@ -103,16 +103,16 @@ All other props passed to this component are passed as attributes to the toggle 
 Add this to pages where the theme should persist without any visible toggle buttons
 
 ```jsx
-<ThemeToggle hide />
+<MultiThemeToggle hide />
 ```
 
 ### Listen to system theme preference changes
 
-Use the `dark` prop on a theme to for it to detect dark theme preference, can only be used on one `<ThemeToggle>` per `selector`
+Use the `dark` prop on a theme to for it to detect dark theme preference, can only be used on one `<MultiThemeToggle>` per `selector`
 
 ```jsx
-<ThemeToggle dark>This theme will toggle if prefers-color-scheme is dark</ThemeToggle>
-<ThemeToggle theme="blue">This theme will only toggle if this button is clicked</ThemeToggle>
+<MultiThemeToggle dark>This theme will toggle if prefers-color-scheme is dark</MultiThemeToggle>
+<MultiThemeToggle theme="blue">This theme will only toggle if this button is clicked</MultiThemeToggle>
 ```
 
 ### Scope themes using selector
@@ -120,23 +120,23 @@ Use the `dark` prop on a theme to for it to detect dark theme preference, can on
 Themes can be added to any element on the page using the `selector` prop, this example adds 4 theme options to only the footer
  
 ```jsx
-<ThemeToggle selector="footer">Toggle Dark Footer Theme</ThemeToggle>
-<ThemeToggle selector="footer" theme="blue" dark>Toggle Blue Footer Theme</ThemeToggle>
-<ThemeToggle selector="footer" theme="green">Toggle Green Footer Theme</ThemeToggle>
-<ThemeToggle selector="footer" theme="red">Toggle Red Footer Theme</ThemeToggle>
+<MultiThemeToggle selector="footer">Toggle Dark Footer Theme</MultiThemeToggle>
+<MultiThemeToggle selector="footer" theme="blue" dark>Toggle Blue Footer Theme</MultiThemeToggle>
+<MultiThemeToggle selector="footer" theme="green">Toggle Green Footer Theme</MultiThemeToggle>
+<MultiThemeToggle selector="footer" theme="red">Toggle Red Footer Theme</MultiThemeToggle>
 ```
 
 ### Using with `<IconSwitch>`
 
 ```jsx
 ---
-import { ThemeToggle, IconSwitch } from 'astro-headless-ui';
+import { MultiThemeToggle, IconSwitch } from 'astro-headless-ui';
 import { Icon } from 'astro-icon';
 ---
-<ThemeToggle style="padding:.5rem;">
+<MultiThemeToggle style="padding:.5rem;">
   <IconSwitch size="2rem"> 
     <Icon name="ri:sun-foggy-line"/>
     <Icon name="ri:moon-cloudy-line"/>
   </IconSwitch>
-</ThemeToggle>
+</MultiThemeToggle>
 ```
