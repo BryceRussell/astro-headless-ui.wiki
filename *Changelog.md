@@ -1,3 +1,8 @@
+## `0.17`
+
+- Added `<CodeCopy>` a copy code button that gets attached to code blocks
+- Renamed `<ThemeIcon>` to `IconSwitch` because it also works with `<CodeCopy>`
+
 ## `0.16`
 
 - Old `<ThemeToggle>` renamed `<DarkThemeToggle>`, a simpler theme toggle for websites with only light/dark
