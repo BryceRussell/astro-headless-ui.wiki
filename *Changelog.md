@@ -1,8 +1,8 @@
 ## `0.17`
 
 - Added `<CodeCopy>` a copy code button that gets attached to code blocks
-- Renamed `<ThemeIcon>` to `IconSwitch` because it also works with `<CodeCopy>`
-- Rename `<ThemeToggle>` to `<MultiThemeToggle>` to be more consise
+- Renamed `<ThemeIcon>` to `<IconSwitch>` because it also works with `<CodeCopy>`
+- Rename `<ThemeToggle>` to `<MultiThemeToggle>` to be more consise and match `<DarkThemeToggle>`
 
 ## `0.16`
 
