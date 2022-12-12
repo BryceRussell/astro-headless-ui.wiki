@@ -1,6 +1,7 @@
 # Introduction
 
-**Currently WIP**
+![npm](https://img.shields.io/npm/v/astro-headless-ui?label=version%20&logo=npm)
+![npm](https://img.shields.io/npm/dm/astro-headless-ui?label=downloads&logo=npm)
 
 Astro Headless UI is a collection of headless components and utilities for Astro
 
@@ -12,8 +13,8 @@ This library contains four components types, each type implements a different he
 
 HTML Element with an attached stylesheet
 
-**[`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
-**`<ThemeIcon>`**
+**[`<AnimatedSpriteSheet>`](/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
+**`<IconSwitch>`**
 
 ### Component
 
@@ -31,7 +32,9 @@ HTML Element generator, mostly takes advantage of Astro's slot API
 
 Interactive HTML Element using vanilla js
 
-**`<ThemeToggle>`**
+**[`<DarkThemeToggle>`](/BryceRussell/astro-headless-ui/wiki/DarkThemeToggle)**
+**[`<ThemeToggle>`](/BryceRussell/astro-headless-ui/wiki/ThemeToggle)**
+**`<CodeCopy>`**
 
 ### Client Script
 
