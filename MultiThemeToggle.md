@@ -34,17 +34,17 @@ import { MultiThemeToggle } from 'astro-headless-ui';
 
 ```html
 <script> ... </script>
-<button onclick="bodydarkToggle()" aria-label="Toggle dark theme">
+<button onclick="darkTogglergnSG()" aria-label="Toggle dark theme">
   Toggle Dark Theme
 </button>
 
 <script> ... </script>
-<button onclick="bodygreenToggle()" aria-label="Toggle green theme">
+<button onclick="greenTogglergnSG()" aria-label="Toggle green theme">
   Toggle Green Theme
 </button>
 
 <script> ... </script>
-<button onclick="bodyblueToggle()" aria-label="Toggle blue theme">
+<button onclick="blueTogglergnSG()" aria-label="Toggle blue theme">
   Toggle Blue Theme
 </button>
 ```
