@@ -1,6 +1,6 @@
 ## `0.18-0.19`
 
-- Fix import typos
+- Fix import typos that only showed after publishing
 - Temporarily removed `<NetworkProp>` from exporting due to weird bug
 
 ```
