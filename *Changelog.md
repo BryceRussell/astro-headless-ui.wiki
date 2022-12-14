@@ -1,3 +1,15 @@
+## `0.18-0.19`
+
+- Fix import typos
+- Temporarily removed `<NetworkProp>` from exporting due to weird bug
+
+```
+ error   Could not import `/node_modules/astro-headless-ui/scripts/NetworkProp.astro?astro&type=style&index=0  Hint:
+    This is often caused by a typo in the import path. Please make sure the file exists.
+  Stacktrace:
+Error: failed to load module for ssr: /node_modules/astro-headless-ui/scripts/NetworkProp.astro?astro&type=style&index=0&lang.css
+```
+
 ## `0.17`
 
 - Added `<CodeCopy>` a copy code button that gets attached to code blocks
