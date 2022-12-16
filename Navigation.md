@@ -13,7 +13,7 @@ Create link a list of links using JS objects, useful for configuration files and
 
 This component is useful when using a config to control navigation on your website, though it has many helpful features that make it useful any time there is a list of links on your site
 
-**Example**: 
+## How to Use
 
 ```tsx
 ---
