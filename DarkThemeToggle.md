@@ -6,12 +6,16 @@ The easiest way to use this component is in an element that is shared across all
 
 ## Features
 
-- Create a button with toggle function attached
-- Toggles the `dark` class on the body
+- Create a button with dark/light toggle function
+- Add/remove 'dark' class from `<body>`
 - Persist theme using `sessionStorage`
 - Listen to system preference changes
 - Ability to hide button and keep script for persistence
 - Add `aria-label` by default, can override
+
+## When do I use this?
+
+This component is used when you want to have a button toggle between a light and dark theme while also persisting between pages and listening to system preferences
 
 ## How to use
 
