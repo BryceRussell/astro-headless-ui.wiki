@@ -1,16 +1,21 @@
-This is the SSR component version of Astro's SSG [`paginate()`](https://docs.astro.build/en/reference/api-reference/#paginate) method
+This component is like the SSR version of Astro's SSG [`paginate()`](https://docs.astro.build/en/reference/api-reference/#paginate) function, create paginated dynamic routes using SSR
 
-**Features**:
+[Stackblitz Example/Demo](https://stackblitz.com/edit/github-pot44t-dmheae?file=src%2Fpages%2F[...page].astro)
 
-- Paginate an array of data
-- Compatible with indexes
-- Compatible with `<Pagination>` component for page navigation
-- Alternatively render a specific page using the page number as a named slot
-- Render `error` slot if page number doesn't exist
+## Features
 
-**Example**:
+- Create array of pages from an array of data
+- Use slot functions as render templates for pages
+- Works with index pages
+- Compatible with `<Pagination>` component for page link navigation
+- Alternatively render a page using the page number as a named slot
+- Renders `error` slot if page number doesn't exist
 
-[Stackblitz example](https://stackblitz.com/edit/github-pot44t-dmheae?file=src%2Fpages%2F[...page].astro)
+## When do I use this?
+
+This component is used when you want the to create a paginated dynamic route using SSR
+
+## How to use
 
 ```tsx
 ---
@@ -248,8 +253,8 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
 </Paginate>
 ```
 
-### Stackblitz Example
+### Stackblitz Demo
 
-This example shows how to setup page navigation and paginate include the index in pagination
+This is a small demo/example project showing how to use `<Paginate>` and `<Pagination>` to paginate an array of 100 posts from [jsonplaceholder](https://jsonplaceholder.typicode.com/)
 
-[Stackblitz Example](https://stackblitz.com/edit/github-pot44t-dmheae?file=src%2Fpages%2F[...page].astro) 
+https://stackblitz.com/edit/github-pot44t-dmheae?file=src%2Fpages%2F[...page].astro
