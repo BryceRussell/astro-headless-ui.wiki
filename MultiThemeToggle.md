@@ -4,10 +4,6 @@ The easiest way to use this component is in a component that is shared across al
 
 > **Note**: If your website only needs a light(default) and dark theme then try out the much smaller and simpler [`<DarkThemeToggle>`](/BryceRussell/astro-headless-ui/wiki/DarkThemeToggle) component
 
-## When do I use this?
-
-This component is used when you want more than two themes (light/dark), it allows you to define as many theme options (classes) for an element as you want and even have multiple themed elements per page with persistence and system preference detection
-
 ## Features
 
 - Define what element gets themed
@@ -17,6 +13,10 @@ This component is used when you want more than two themes (light/dark), it allow
 - Option to add system preference listener
 - Ability to hide button and keep script for persistence
 - Automatically add and `aria-label`, can override
+
+## When do I use this?
+
+This component is used when you want more than two themes (light/dark), it allows you to define as many theme options (classes) for an element as you want and even have multiple themed elements per page with persistence and system preference detection
 
 ## How to use
 
