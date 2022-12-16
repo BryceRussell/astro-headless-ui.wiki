@@ -1,4 +1,17 @@
-Create link navigation from a config object
+Create link a list of links using JS objects, useful for configuration files and more
+
+## Features
+
+- Create a list of links using a JS object
+- Pass attributes if link is 'active'
+- 3 different ways to add active attributes (join, spread, replace) 
+- Define default attributes applied to all links
+- Use slots functions as render templates for links
+- Define alternative render for active link using 'active' named slot
+
+## When do I use this?
+
+This component is useful when using a config to control navigation on your website, though it has many helpful features that make it useful any time there is a list of links on your site
 
 **Example**: 
 
@@ -48,7 +61,7 @@ const links = {
 ```tsx
 interface Link extends HTMLAttributes<'a'> {
     text?: string;
-    active?: ActiveProps;
+    active?: Active;
     mode?: 'join'|'spread'|'replace';
 }
 ```
@@ -62,14 +75,14 @@ If customizing this component using slots this can be an array of anything, arra
 ```tsx
 interface Link extends HTMLAttributes<'a'> {
     text?: string;
-    active?: ActiveProps;
+    active?: Active;
     mode?: 'join'|'spread'|'replace';
 }
 ```
 
-Define a global prop object (avoid defining the same prop multiple times inside `links`)
+Define default attributes that are spread onto to all links
 
-Passes props to every object inside the `links` prop
+Helps to avoid attribute repetition in the `links` prop
 
 ### `active?: Active`
 
@@ -79,17 +92,17 @@ interface Active extends HTMLAttributes<'a'> {
 }
 ```
 
-Define a global [`active`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#active-htmlattributesa) prop (avoid defining [`active`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#active-htmlattributesa) multiple times inside `links`)
+Define an [`active`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#active-htmlattributesa) prop object for all links
 
-Passed to all objects inside the `links` prop
+All attributes in this object will be passed to a link if 'active', `mode` prop controls how attributes are added
 
 ### `mode?: 'join'|'spread'|'replace'`
 
-Define a global [`mode`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#mode-joinspreadreplace) prop (avoid defining [`mode`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#mode-joinspreadreplace) multiple times inside `links`)
+**Default**: `join`
 
-Passed to all objects inside the `links` prop
+Define a default [`mode`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#mode-joinspreadreplace) prop for all links
 
-**Note**: The [`mode`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link#mode-joinspreadreplace) prop defaults to `'join'`
+Controls how 'active' object is added to links
 
 ## Slot Arguments
 
@@ -97,34 +110,35 @@ All slots have access to a `link` argument for defining rendering templates
 
 Defining a rendering template using slots overrides the default [`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link) render
 
-```tsx
-<Navigation {...basicLinks}>
-  {link => <li><a href={link.href} class={link.class}>{link.text}</a></li>}
-</Navigation>
-```
 
 ```ts
-interface LinkProps extends HTMLAttributes<'a'> {
+interface Link extends HTMLAttributes<'a'> {
     text?: string;
-    active?: ActiveProps;
+    active?: Active;
     mode?: 'join'|'spread'|'replace';
 }
 
-interface ActiveProps extends HTMLAttributes<'a'> {
+interface Active extends HTMLAttributes<'a'> {
     text?: string;
 }
+```
+
+```tsx
+<Navigation {...links}>
+  {link => <li><a href={link.href} class={link.class}>{link.text}</a></li>}
+</Navigation>
 ```
 
 ## Slots
 
 ### `default`
 
-Default rendering template for links
+Default rendering template for all links
 
 **Example**:
 
 ```ts
-<Navigation {...basicLinks}>
+<Navigation {...links}>
   {link => <li><a href={link.href} class={link.class}>{link.text}</a></li>}
 </Navigation>
 ```
@@ -136,11 +150,8 @@ Rendering template for 'active' links only
 **Example**:
 
 ```ts
-<Navigation {...basicLinks}>
-  {link => <li><a href={link.href} class={link.class}>{link.text}</a></li>}
-  <active slot="active">
-    {link => <li><a href={link.href} class:list={[link.class, link.active.class]}>{link.text}</a></li>}
-  </active>
+<Navigation {...links}>
+  <a slot="active">This is an active link</a>
 </Navigation>
 ```
 
