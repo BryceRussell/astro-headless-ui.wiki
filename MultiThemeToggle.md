@@ -87,14 +87,13 @@ Stops the button from rendering, but keeps the script. Useful for pages where th
 
 **Type**: `HTMLAttributes<'button'>`
 
-**Default**: ```js
+**Default**:
+```js
 {
   onclick: `${scope}${theme}()`,
   'aria-label': `Toggle ${theme} theme`,
 }
 ```
-
-All other props passed to this component are passed as attributes to the toggle button (`id`, `class`, `style`, `aria-label`, `...`)
 
 ## Examples
 
@@ -105,6 +104,8 @@ Add this to pages where the theme should persist without any visible toggle butt
 ```jsx
 <MultiThemeToggle hide />
 ```
+
+All other props passed to this component are passed as attributes to the toggle button (`id`, `class`, `style`, `aria-label`, `...`)
 
 ### Listen to system theme preference changes
 
