@@ -1,11 +1,20 @@
 CSS stylesheet template for animating spritesheets using keyframe animations
 
-Supports horizontal, vertical, and grid spritsheets
+## Features
 
-**Example**:
+- Animate spritesheets
+- Supports horizontal, vertical, and grid spritesheets
+- Change speed
+- Ability to hide default animation element
 
-![Example of a spritehseet being animated](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/animated-spritesheet/example-1.gif)
-![Spritesheet being animated in example](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/animated-spritesheet/example-2.png)
+## When do I use this?
+
+This component is used when you want to animate a spritesheet using only CSS. It will eventually also be compatible with `<ScrollProp>` for the ability to animate on scroll
+
+## How to use
+
+![GIF of spritesheet animation](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/animated-spritesheet/example-1.gif)
+![Spritesheet](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/animated-spritesheet/example-2.png)
 
 ```tsx
 <AnimatedSpriteSheet
@@ -18,23 +27,21 @@ Supports horizontal, vertical, and grid spritsheets
 />
 ```
 
-**Using the animation**:
-
-To use the animation add the class (`{name}-animation`) to an element
-
-**Example**: 
-
 ```html
 <div class="boom-animation"></div>
+
+<style>
+  ...
+</style>
 ```
 
 ## Props
 
 ### `name: string`
 
-Name of the animation
+Class the animation gets attached to
 
-Used to create class for your animation: `{name}-animation`
+> **Note**: Use unique a class name to avoid style collisions with other classes in your project
 
 ### `url: string`
 
@@ -42,11 +49,11 @@ A css `url()` to the spritesheet image
 
 ### `height: number`
 
-Height of spritesheet in `px`
+Height of spritesheet image in `px`
 
 ### `width: number`
 
-Width of spritesheet in `px`
+Width of spritesheet image in `px`
 
 ### `cols?: number`
 
@@ -66,10 +73,14 @@ Speed in `ms`
 
 **Default**: `1000`
 
+> **Note**: The speed of the animation seems to be relative to the orientation and number of frames, different animations may need different speeds in order to match each others framerate
+
 ### `hide?: boolean`
 
 **Default**: `false`
 
-Hide the default animation element (`<div class="{name}-animation"></div>`)
+Hide the default animation element 
 
-**Note**: To use the animation somewhere else add the class (`{name}-animation`) to an element
+`<div class={name}></div>`
+
+**Note**: To use the animation on another element add the animations class to it (`name` prop)
