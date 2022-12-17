@@ -11,8 +11,6 @@ Hierarchical link navigation of a URL
 
 ![Breadcrumb example 1](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/breadcrumb/example-1.PNG)
 
-> **Note**: This is the default render without using slot customization
-
 ```tsx
 // "src/pages/posts/categories/javascript/tutorial"
 ---
@@ -39,6 +37,7 @@ import { Breadcrumb } from 'astro-headless-ui';
 </nav>
 ```
 
+> **Note**: This is the default render without using slot customization
 
 ## Props
 
@@ -92,10 +91,9 @@ interface link {
 
 ## Slots
 
-Slots allow you to tweak how you want your component to be rendered
+Slots allow you to control how your breadcrumb is rendered
 
 **Example**:
-
 
 ![Breadcrumb example 2](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/breadcrumb/example-2.PNG)
 
