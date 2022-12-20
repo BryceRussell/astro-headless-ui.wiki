@@ -29,6 +29,19 @@ import { DarkThemeToggle, IconSwitch } from 'astro-headless-ui';
 </DarkThemeToggle>
 ```
 
+**Output**:
+
+```html
+<span class="theme-icons">
+  <svg>...</svg>
+  <svg>...</svg>
+</span>
+
+<style>
+ ...
+</style>
+```
+
 ## Props
 
 ### `as?: string`
