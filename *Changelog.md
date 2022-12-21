@@ -1,3 +1,12 @@
+## `0.21`
+
+- Fix error with types not being found when importing, also fixes prop typing
+
+## `0.20`
+
+- Add start for `<TableOfContents>`, on pause until slots can be passed recursively or will have to use `astro-json-element`
+- Tiny refactor on **[`<IconSwitch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/IconSwitch)**, removed opinionated defaults
+
 ## `0.18-0.19`
 
 - Fix import typos that only showed after publishing
