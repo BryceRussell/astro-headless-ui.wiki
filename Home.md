@@ -14,7 +14,7 @@ This library contains four components types, each type implements a different he
 HTML Element with an attached stylesheet
 
 **[`<AnimatedSpriteSheet>`](/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
-**`<IconSwitch>`**
+**[`<IconSwitch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/IconSwitch)**
 
 ### Component
 
