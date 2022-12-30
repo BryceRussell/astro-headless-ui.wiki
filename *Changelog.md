@@ -1,6 +1,7 @@
 ## `0.21`
 
 - ~~Fix error with types not being found when importing, also fixes prop typing~~
+- Added `<Network>` prop back
 
 ## `0.20`
 
@@ -10,14 +11,7 @@
 ## `0.18-0.19`
 
 - Fix import typos that only showed after publishing
-- Temporarily removed `<NetworkProp>` from exporting due to weird bug
-
-```
- error   Could not import `/node_modules/astro-headless-ui/scripts/NetworkProp.astro?astro&type=style&index=0  Hint:
-    This is often caused by a typo in the import path. Please make sure the file exists.
-  Stacktrace:
-Error: failed to load module for ssr: /node_modules/astro-headless-ui/scripts/NetworkProp.astro?astro&type=style&index=0&lang.css
-```
+- Temporarily removed `<NetworkProp>` from exporting due to weird bug (It was a space in the project folder)
 
 ## `0.17`
 
