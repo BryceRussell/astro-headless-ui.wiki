@@ -1,6 +1,6 @@
 ## `0.21`
 
-- Fix error with types not being found when importing, also fixes prop typing
+- ~~Fix error with types not being found when importing, also fixes prop typing~~
 
 ## `0.20`
 
