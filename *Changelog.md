@@ -1,3 +1,7 @@
+## `0.23`
+
+- Refactor `<CodeCopy>` to use `<template>`
+
 ## `0.22`
 
 - Added `<Switch>` component, uses named slots like a switch statement
