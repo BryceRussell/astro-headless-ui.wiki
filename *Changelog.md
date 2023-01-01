@@ -5,6 +5,7 @@
 - Moved `<keyboardProp>` and `<NetworkProperty>` to component archive, too niche/specialized
 - Rename dynamic CSS scripts from `{name}Prop` to `{name}Property`
 - Tiny refactor on `<ScrollProperty>` and `<MouseProperty>`, added ability to override default variable names
+- Move `<NoScriptProperty>` to style components
 - Added `default` prop to `<NoScriptProperty>`
 
 ## `0.21`
