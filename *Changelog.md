@@ -7,64 +7,64 @@
 - Tiny refactor on `<ScrollProperty>` and `<MouseProperty>`, added ability to override default variable names
 - Added `default` prop to `<NoScriptProperty>`
 
-### `0.21`
+## `0.21`
 
 - ~~Fix error with types not being found when importing, also fixes prop typing~~
 - Added `<Network>` prop back
 
-### `0.20`
+## `0.20`
 
 - Add start for `<TableOfContents>`, on pause until slots can be passed recursively or will have to use `astro-json-element`
 - Tiny refactor on **[`<IconSwitch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/IconSwitch)**, removed opinionated defaults
 
-### `0.18-0.19`
+## `0.18-0.19`
 
 - Fix import typos that only showed after publishing
 - Temporarily removed `<NetworkProp>` from exporting due to weird bug (It was a space in the project folder)
 
-### `0.17`
+## `0.17`
 
 - Added `<CodeCopy>` a copy code button that gets attached to code blocks
 - Renamed `<ThemeIcon>` to `<IconSwitch>` because it also works with `<CodeCopy>`
 - Rename `<ThemeToggle>` to `<MultiThemeToggle>` to be more consise and match `<DarkThemeToggle>`
 
-### `0.16`
+## `0.16`
 
 - Old `<ThemeToggle>` renamed `<DarkThemeToggle>`, a simpler theme toggle for websites with only light/dark
 - Refactor `<ThemeToggle>` into a more advanced multi theme script
 - Refactor [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) and `<ThemeIcon>` into new more consistent pattern for style components
 
-#### `0.15`
+## `0.15`
 
 - Added `<ThemeToggle>` a dark mode button/script
 - Added `<ThemeIcon>`, animated icon switch on theme change, shows an icon related to the current theme
 
-#### `0.14`
+## `0.14`
 
 - Remove trailing slashes from [`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb) [`url`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb#url-urlstring)
 - Refactor `<NetworkProp>`
 
-#### `0.13`
+## `0.13`
 
 - Added ability to [target page number](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#number) for alternative render inside [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)
 using slots
 - Fix package.json
 
-#### `0.12`
+**`0.12`**
 
 - Added [`defaults`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation#defaults-linkprops) prop to [`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)
 - Fix repository link in package.json 
 
-#### `0.11`
+**`0.11`**
 
 - Added [`before`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#before-stringnumber) and [`after`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#after-stringnumber) prop to [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination) to give more control over which links are displayed
 - Added [`hide`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet#hide-boolean) prop to [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) as an option to hide the default animation element
 
-#### `0.10`
+**`0.10`**
 
 - Fixed [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet), all spritesheet orientations should now work (horizontal, vertical, and grids)
 
-#### `0.09`
+**`0.09`**
 
 - Added [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet), a CSS stylesheet template for animating spritesheets using CSS keyframe animations
 - Refactor `<Map>` component
