@@ -50,7 +50,7 @@
 using slots
 - Fix package.json
 
-**`0.12`**
+## `0.12`
 
 - Added [`defaults`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation#defaults-linkprops) prop to [`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)
 - Fix repository link in package.json 
