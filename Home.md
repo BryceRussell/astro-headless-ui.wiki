@@ -27,7 +27,7 @@ HTML Element generator, mostly takes advantage of Astro's slot API
 **[`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)**
 **[`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)**
 **[`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)**
-**`<Map>`**
+**[`<Map>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Map)**
 **`<Switch>`**
 
 ### Client Component
