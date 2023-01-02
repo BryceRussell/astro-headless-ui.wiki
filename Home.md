@@ -13,7 +13,7 @@ This library contains four components types, each type implements a different he
 
 HTML Element with an attached stylesheet
 
-**`<NoScriptProperty>`**
+**[`<NoScriptProperty>`](https://github.com/BryceRussell/astro-headless-ui/wiki/NoScriptProperty)**
 **[`<AnimatedSpriteSheet>`](/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
 **[`<IconSwitch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/IconSwitch)**
 
