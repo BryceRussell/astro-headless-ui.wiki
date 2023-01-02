@@ -71,7 +71,7 @@ import { DarkThemeToggle, IconSwitch } from 'astro-headless-ui';
 import { Icon } from 'astro-icon';
 ---
 <DarkThemeToggle style="padding:.5rem;">
-  <IconSwitch size="2rem"> 
+  <IconSwitch active="body.dark" size="2rem"> 
     <Icon name="ri:sun-foggy-line"/>
     <Icon name="ri:moon-cloudy-line"/>
   </IconSwitch>
