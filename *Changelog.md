@@ -1,7 +1,7 @@
 ## `0.23`
 
 - Refactor `<CodeCopy>` to use `<template>`
-- Tiny refactor `<NoScriptProperty>`, made the included class optional
+- Tiny refactor `<NoScriptProperty>`, added `<slot />` and made the included class optional
 
 ## `0.22`
 
