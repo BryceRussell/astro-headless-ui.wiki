@@ -1,7 +1,5 @@
 A dark mode button toggle and script designed for websites with a light(default) and dark theme
 
-The easiest way to use this component is in an element that is shared across all pages like a navbar or footer
-
 > **Note**: This component is for websites with only a light(default) and dark theme, for more advanced theme features like scoping and defining multiple themes try out the [`<MultiThemeToggle>`](https://github.com/BryceRussell/astro-headless-ui/wiki/MultiThemeToggle) component
 
 ## Features
