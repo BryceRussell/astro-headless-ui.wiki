@@ -61,17 +61,17 @@ Add this to pages where the theme should persist without any visible toggle butt
 <DarkThemeToggle hide />
 ```
 
-### Using with `<IconSwitch>`
+### Using with `<IconSwitcher>`
 
 ```jsx
 ---
-import { DarkThemeToggle, IconSwitch } from 'astro-headless-ui';
+import { DarkThemeToggle, IconSwitcher } from 'astro-headless-ui';
 import { Icon } from 'astro-icon';
 ---
 <DarkThemeToggle style="padding:.5rem;">
-  <IconSwitch active="body.dark" size="2rem"> 
+  <IconSwitcher active="body.dark" size="2rem"> 
     <Icon name="ri:sun-foggy-line"/>
     <Icon name="ri:moon-cloudy-line"/>
-  </IconSwitch>
+  </IconSwitcher>
 </DarkThemeToggle>
 ```
