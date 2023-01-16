@@ -1,7 +1,13 @@
 ## `0.23`
 
+- Rename `<IconSwitch>` to `<IconSwitcher>` to make it stand out more from `<Switch>`
+- Added `<Show>`, acts like a conditional/ternary statement mostly used for default `<Switch>`
+- Major refactor on `<Switch>`
+  - Made `name` prop and its behavior optional
+  - by default expects a `<Show>` component as a child with a number as a named slot
+  - Filter/sorts numbered named slots and going in order will only render the first slot that contains content
 - Refactor `<CodeCopy>` to use `<template>`
-- Tiny refactor `<NoScriptProperty>`, added `<slot />` and made the included class optional
+- Added `<slot />` to `<NoScriptProperty>` and made the included hide class optional
 
 ## `0.22`
 
