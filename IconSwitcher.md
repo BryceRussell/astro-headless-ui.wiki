@@ -19,13 +19,13 @@ This component is useful when you want to display the state of a page/element us
 
 ```jsx
 ---
-import { DarkThemeToggle, IconSwitch } from 'astro-headless-ui';
+import { DarkThemeToggle, IconSwitcher } from 'astro-headless-ui';
 ---
 <DarkThemeToggle>
-  <IconSwitch name="theme-icons" active="body.dark" size="1.25em">
+  <IconSwitcher name="theme-icons" active="body.dark" size="1.25em">
     <Icon name="carbon:sun"/>
     <Icon name="carbon:moon"/>
-  </IconSwitch>
+  </IconSwitcher>
 </DarkThemeToggle>
 ```
 
@@ -111,10 +111,10 @@ All other props are passed as attributes to the base element (`id`, `class`, `st
 This slot expects two child icons to be passed like
 
 ```
-<IconSwitch>
+<IconSwitcher>
   <Icon name=""/>
   <Icon name=""/>
-</IconSwitch>
+</IconSwitcher>
 ```
 
 ## Examples
@@ -123,13 +123,13 @@ This slot expects two child icons to be passed like
 
 ```jsx
 ---
-import { DarkThemeToggle, IconSwitch } from 'astro-headless-ui';
+import { DarkThemeToggle, IconSwitcher } from 'astro-headless-ui';
 ---
 <DarkThemeToggle>
-  <IconSwitch name="theme-icons" active="body.dark" size="1.25em">
+  <IconSwitcher name="theme-icons" active="body.dark" size="1.25em">
     <Icon name="carbon:sun"/>
     <Icon name="carbon:moon"/>
-  </IconSwitch>
+  </IconSwitcher>
 </DarkThemeToggle>
 ```
 
@@ -137,12 +137,12 @@ import { DarkThemeToggle, IconSwitch } from 'astro-headless-ui';
 
 ```jsx
 ---
-import { CodeCopy, IconSwitch } from 'astro-headless-ui';
+import { CodeCopy, IconSwitcher } from 'astro-headless-ui';
 ---
 <CodeCopy>
- <IconSwitch name="copy-icons" active="button.copied" size="1.5rem">
+ <IconSwitcher name="copy-icons" active="button.copied" size="1.5rem">
     <Icon name="fluent:clipboard-20-regular"/>
     <Icon name="fluent:clipboard-task-20-regular"/>
-  </IconSwitch>
+  </IconSwitcher>
 </CodeCopy>
 ```
