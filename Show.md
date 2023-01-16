@@ -29,11 +29,11 @@ if `false` renders the `false` slot
 
 ## Slots
 
-`default`
+### `default`
 
 Rendered if `when` prop is `true`
 
-`false`
+### `false`
 
 Rendered if `when` prop is `false`
 
