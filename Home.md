@@ -15,7 +15,7 @@ HTML Element with an attached stylesheet
 
 **[`<NoScriptProperty>`](https://github.com/BryceRussell/astro-headless-ui/wiki/NoScriptProperty)**
 **[`<AnimatedSpriteSheet>`](/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet)**
-**[`<IconSwitch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/IconSwitch)**
+**[`<IconSwitcher>`](https://github.com/BryceRussell/astro-headless-ui/wiki/IconSwitcher)**
 
 ### Component
 
