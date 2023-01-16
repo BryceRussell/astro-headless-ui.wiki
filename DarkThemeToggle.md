@@ -8,7 +8,7 @@ A dark mode button toggle and script designed for websites with a light(default)
 - Add/remove 'dark' class from `<body>`
 - Persist theme using `sessionStorage`
 - Listen to system preference changes
-- Ability to hide button and keep script for persistence
+- Ability to hide button and keep script for theme persistence
 - Add `aria-label` by default, can override
 
 ## When do I use this?
