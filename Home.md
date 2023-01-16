@@ -122,7 +122,7 @@ import { Icon } from 'astro-icon';
 ![Breadcrumb example 1](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/breadcrumb/example-1.PNG)
 
 ```tsx
-// "src/pages/blog/categories/javascript/tutorial"
+// "src/pages/posts/categories/javascript/tutorial"
 ---
 import { Breadcrumb } from 'astro-headless-ui';
 ---
