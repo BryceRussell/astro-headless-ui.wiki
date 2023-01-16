@@ -127,17 +127,17 @@ Themes can be added to any element on the page using the `selector` prop, this e
 <MultiThemeToggle selector="footer" theme="red">Toggle Red Footer Theme</MultiThemeToggle>
 ```
 
-### Using with `<IconSwitch>`
+### Using with `<IconSwitcher>`
 
 ```jsx
 ---
-import { MultiThemeToggle, IconSwitch } from 'astro-headless-ui';
+import { MultiThemeToggle, IconSwitcher } from 'astro-headless-ui';
 import { Icon } from 'astro-icon';
 ---
 <MultiThemeToggle style="padding:.5rem;">
-  <IconSwitch size="2rem"> 
+  <IconSwitcher size="2rem"> 
     <Icon name="ri:sun-foggy-line"/>
     <Icon name="ri:moon-cloudy-line"/>
-  </IconSwitch>
+  </IconSwitcher>
 </MultiThemeToggle>
 ```
