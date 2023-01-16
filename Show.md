@@ -1,8 +1,21 @@
-Acts like either a conditional or ternary statement, mostly used as conditional slot inside of a `<Switch>` component
+Acts like a conditional or ternary statement, mostly used as conditional child slot inside of a `<Switch>` component
 
 ## When do I Use This?
 
-This is mostly used as a slot inside a `<Switch>` component, but it can also be used like a conditional or ternary render expression
+This component is mostly used as a child slot inside of a `<Switch>` component, but it can also be used like a conditional or ternary expression
+
+## How to Use
+
+```jsx
+---
+import { Show } from 'astro-headless-ui';
+---
+<Show when={true}>
+    <h1>I am True</h1>
+</Show>
+```
+
+**[More Examples](#examples)**
 
 ## Props
 
@@ -30,8 +43,12 @@ Rendered if `when` prop is `false`
 
 ```jsx
 <Show when={true}>
-    <h1>Only Rendered if true</h1>
+    <h1>I am True</h1>
 </Show>
+```
+
+```html
+<h1>I am True</h1>
 ```
 
 ### Ternary
@@ -39,10 +56,14 @@ Rendered if `when` prop is `false`
 Create a ternary by taking advantage of the `false` slot
 
 ```jsx
-<Show when={true}>
+<Show when={fale}>
     <h1>I am true</h1>
     <h1 slot='false'>I am false</h1>
 </Show>
+```
+
+```html
+<h1>I am false</h1>
 ```
 
 ### Use inside <Switch>
@@ -51,13 +72,13 @@ Create a ternary by taking advantage of the `false` slot
 <Switch>
     <h3>This is a fallback</h3>
     <Show slot="1" when={false}>
-        <h3>1 is True</h3>
+        <h1>1 is True</h1>
     </Show>
     <Show slot="2" when={true}>
-        <h3>2 is True</h3>
+        <h1>2 is True</h1>
     </Show>
     <Show slot="3" when={true}>
-        <h3>3 is True</h3>
+        <h1>3 is True</h1>
     </Show>
 </Switch>
 ```
@@ -65,5 +86,5 @@ Create a ternary by taking advantage of the `false` slot
 **Output**
 
 ```html
-<h3>2 is True</h3>
+<h1>2 is True</h1>
 ```
