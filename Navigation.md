@@ -1,4 +1,4 @@
-Create link a list of links using JS objects, useful for configuration files and more
+Create a list of links using JS objects, useful for configuration files and more
 
 ## Features
 
