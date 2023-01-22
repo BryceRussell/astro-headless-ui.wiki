@@ -36,7 +36,7 @@ HTML Element generator, mostly takes advantage of Astro's slot API
 Interactive HTML Element using vanilla js
 
 **[`<DarkThemeToggle>`](/BryceRussell/astro-headless-ui/wiki/DarkThemeToggle)**
-**[`<ThemeToggle>`](/BryceRussell/astro-headless-ui/wiki/ThemeToggle)**
+**[`<MultiThemeToggle>`](/BryceRussell/astro-headless-ui/wiki/MultiThemeToggle)**
 **`<CodeCopy>`**
 
 ### Client Script
