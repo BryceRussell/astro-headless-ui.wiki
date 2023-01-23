@@ -14,6 +14,9 @@ import { Show } from 'astro-headless-ui';
     <h1>I am True</h1>
 </Show>
 ```
+```html
+<h1>I am True</h1>
+```
 
 **[More Examples](#examples)**
 
@@ -46,7 +49,6 @@ Rendered if `when` prop is `false`
     <h1>I am True</h1>
 </Show>
 ```
-
 ```html
 <h1>I am True</h1>
 ```
@@ -61,7 +63,6 @@ Create a ternary by taking advantage of the `false` slot
     <h1 slot='false'>I am false</h1>
 </Show>
 ```
-
 ```html
 <h1>I am false</h1>
 ```
@@ -82,9 +83,6 @@ Create a ternary by taking advantage of the `false` slot
     </Show>
 </Switch>
 ```
-
-**Output**
-
 ```html
 <h1>2 is True</h1>
 ```
