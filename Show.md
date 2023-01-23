@@ -1,8 +1,8 @@
-Acts like a conditional or ternary statement, mostly used as conditional child slot inside of a `<Switch>` component
+Acts like a conditional or ternary statement, mostly used as conditional child slot inside of a [`<Switch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch) component
 
 ## When do I Use This?
 
-This component is mostly used as a child slot inside of a `<Switch>` component, but it can also be used like a conditional or ternary expression
+This component is mostly used as a child slot inside of a [`<Switch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch) component, but it can also be used like a conditional or ternary expression
 
 ## How to Use
 
@@ -66,7 +66,7 @@ Create a ternary by taking advantage of the `false` slot
 <h1>I am false</h1>
 ```
 
-### Use inside <Switch>
+### Use inside a [`<Switch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch)
 
 ```jsx
 <Switch>
