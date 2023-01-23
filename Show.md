@@ -58,7 +58,7 @@ Rendered if `when` prop is `false`
 Create a ternary by taking advantage of the `false` slot
 
 ```jsx
-<Show when={fale}>
+<Show when={false}>
     <h1>I am true</h1>
     <h1 slot='false'>I am false</h1>
 </Show>
