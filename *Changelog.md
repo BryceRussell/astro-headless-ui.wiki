@@ -1,3 +1,8 @@
+## `0.24`
+
+- Added `loop` prop to `<Map>`
+- Tiny update to `<Switch>`, wrote documentation
+
 ## `0.23`
 
 - Rename `<IconSwitch>` to `<IconSwitcher>` to make it stand out more from `<Switch>`
