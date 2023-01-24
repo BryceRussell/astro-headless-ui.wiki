@@ -1,6 +1,6 @@
 A dark mode button toggle and script designed for websites with a light(default) and dark theme
 
-> **Note**: This component is for websites with only a light(default) and dark theme, for more advanced theme features like scoping and defining multiple themes try out the [`<MultiThemeToggle>`](https://github.com/BryceRussell/astro-headless-ui/wiki/MultiThemeToggle) component
+> **Note**: This component is for websites with only a light(default) and dark theme, for more advanced theme features like defining multiple themes and scoping themes to a specific element try out the [`<MultiThemeToggle>`](https://github.com/BryceRussell/astro-headless-ui/wiki/MultiThemeToggle) component
 
 ## Features
 
