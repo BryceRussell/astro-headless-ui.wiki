@@ -1,7 +1,7 @@
 ## `0.24`
 
 - Added `loop` prop to `<Map>`
-- Tiny update to `<Switch>`, wrote documentation
+- Tiny update to `<Switch>`, created documentation
 - Fix import error in `<CodeCopy>`
 
 ## `0.23`
