@@ -2,6 +2,7 @@
 
 - Added `loop` prop to `<Map>`
 - Tiny update to `<Switch>`, wrote documentation
+- Fix import error in `<CodeCopy>`
 
 ## `0.23`
 
