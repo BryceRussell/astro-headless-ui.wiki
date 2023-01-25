@@ -38,11 +38,15 @@ This component expects an array to be spread over its props like:
 <Map {...[1, 2, 3]}>
 ```
 
+> **Note**: You cannot use the `loop` prop when using spread syntax `<Map {...[]}>`
+
 ### `loop?: number`
 
 **[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Map/#using-loop-prop)**
 
 Make the map loop x number of times, returns current index as slot argument
+
+> **Note**: You cannot use the spread syntax `<Map {...[]}>` when using the `loop` prop
 
 ## Slot Arguments
 
@@ -91,8 +95,6 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
 ```
 
 ### Using [`loop`](https://github.com/BryceRussell/astro-headless-ui/wiki/Map/#loop-number) prop
-
-> **Note**: You cannot spread an array when using loop: `<Map {...[]}>`
 
 ```jsx
 <Map loop={3}>
