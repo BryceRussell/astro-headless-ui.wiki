@@ -124,6 +124,10 @@ In this example the first page of the pagination is completely replaced with a s
 
 ## Examples
 
+### [Demo](https://astro-ssr-pagination-example.netlify.app/posts/4)
+
+Demo using `<Paginate>`, `<Pagination>` and `<Breadcrumb>` components to paginate an array of 100 posts from [jsonplaceholder](https://jsonplaceholder.typicode.com/)
+
 ### Adding navigation with Pagination
 
 Easily add page navigation to your page using the `<Pagination>` component
@@ -252,7 +256,3 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
     </section>
 </Paginate>
 ```
-
-### [Demo](https://astro-ssr-pagination-example.netlify.app/posts/4)
-
-Demo using `<Paginate>`, `<Pagination>` and `<Breadcrumb>` components to paginate an array of 100 posts from [jsonplaceholder](https://jsonplaceholder.typicode.com/)
