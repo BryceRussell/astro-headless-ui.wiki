@@ -1,6 +1,6 @@
 This component is like the SSR version of Astro's SSG [`paginate()`](https://docs.astro.build/en/reference/api-reference/#paginate) function, create paginated dynamic routes using SSR
 
-[Stackblitz Example/Demo](https://stackblitz.com/edit/github-pot44t-dmheae?file=src%2Fpages%2F[...page].astro)
+## [Demo](https://astro-ssr-pagination-example.netlify.app/posts/4)
 
 ## Features
 
