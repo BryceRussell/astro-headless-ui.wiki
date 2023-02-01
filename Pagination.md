@@ -1,8 +1,8 @@
+**[DEMO](https://astro-ssr-pagination-example.netlify.app)**
+
 Link navigation for paginated routes
 
 > **Note**: This component is server side route base pagination, not client side pagination
-
-### [Demo](https://astro-ssr-pagination-example.netlify.app)
 
 ## How to Use:
 
@@ -192,3 +192,9 @@ Target any page number
   <span slot="2">This is the second page's link</span>
 </Pagination>
 ```
+
+## Examples
+
+### [Demo](https://astro-ssr-pagination-example.netlify.app)
+
+Demo using `<Paginate>`, `<Pagination>`, and `<Breadcrumb>`
