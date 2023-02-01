@@ -1,6 +1,6 @@
 This component is like the SSR version of Astro's SSG [`paginate()`](https://docs.astro.build/en/reference/api-reference/#paginate) function, create paginated dynamic routes using SSR
 
-## [Demo](https://astro-ssr-pagination-example.netlify.app/posts/4)
+**[DEMO](https://astro-ssr-pagination-example.netlify.app)**
 
 ## Features
 
@@ -253,8 +253,6 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
 </Paginate>
 ```
 
-### Stackblitz Demo
+### [Demo](https://astro-ssr-pagination-example.netlify.app/posts/4)
 
-This is a small demo/example project showing how to use `<Paginate>` and `<Pagination>` to paginate an array of 100 posts from [jsonplaceholder](https://jsonplaceholder.typicode.com/)
-
-https://stackblitz.com/edit/github-pot44t-dmheae?file=src%2Fpages%2F[...page].astro
+Demo using `<Paginate>`, `<Pagination>` and `<Breadcrumb>` components to paginate an array of 100 posts from [jsonplaceholder](https://jsonplaceholder.typicode.com/)
