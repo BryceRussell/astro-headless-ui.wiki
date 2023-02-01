@@ -197,4 +197,4 @@ Target any page number
 
 ### [Demo](https://astro-ssr-pagination-example.netlify.app)
 
-Demo using `<Paginate>`, `<Pagination>` and `<Breadcrumb>` components to paginate an array of 100 posts from [jsonplaceholder](https://jsonplaceholder.typicode.com/)
+[Demo](https://astro-ssr-pagination-example.netlify.app) that uses the `<Paginate>`, `<Pagination>` and `<Breadcrumb>` components to paginate an array of 100 posts from jsonplaceholder
