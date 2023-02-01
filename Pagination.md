@@ -1,6 +1,6 @@
-**[DEMO](https://astro-ssr-pagination-example.netlify.app)**
-
 Link navigation for paginated routes
+
+**[DEMO](https://astro-ssr-pagination-example.netlify.app)**
 
 > **Note**: This component is server side route base pagination, not client side pagination
 
@@ -197,4 +197,4 @@ Target any page number
 
 ### [Demo](https://astro-ssr-pagination-example.netlify.app)
 
-Demo using `<Paginate>`, `<Pagination>`, and `<Breadcrumb>`
+Demo using `<Paginate>`, `<Pagination>` and `<Breadcrumb>` components to paginate an array of 100 posts from [jsonplaceholder](https://jsonplaceholder.typicode.com/)
