@@ -1,8 +1,10 @@
 Link navigation for paginated routes
 
-**Note**: This component is generated server side for paginated routes like `/posts/1`, `/posts/2`, `/posts/3`. This component does not work for client side pagination
+> **Note**: This component is server side route base pagination, not client side pagination
 
-**Example**:
+### [Demo](https://astro-ssr-pagination-example.netlify.app)
+
+## How to Use:
 
 ![pagination example](https://raw.githubusercontent.com/BryceRussell/astro-headless-ui/master/examples/pagination/example-2.PNG)
 
