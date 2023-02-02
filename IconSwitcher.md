@@ -52,13 +52,15 @@ Use to change the tag of the base element
 
 ### `default?: string`
 
-CSS selector needed to show first icon child, recommended to keep `undefined`
+> **Note**: Advanced use cases only, recommended to keep `undefined`
+
+CSS selector needed to show first icon child
 
 ### `active?: string`
 
 CSS selector needed to show the second icon child
 
-**Example**: `body.dark`, `.copy-button.success`
+**Example**: `body.dark`, `.copy-button.success`, `button.clicked`
 
 ### `name?: string`
 
