@@ -45,7 +45,7 @@ Class the animation gets attached to
 
 ### `url: string`
 
-A css `url()` to the spritesheet image
+Path to the spritesheet image, passed to CSS [`url()`](https://developer.mozilla.org/en-US/docs/Web/CSS/url) function
 
 ### `height: number`
 
