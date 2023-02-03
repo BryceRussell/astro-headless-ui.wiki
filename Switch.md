@@ -1,6 +1,6 @@
 Static flow component similar to [SolidJS `<Switch>`](https://www.solidjs.com/docs/latest/api#switchmatch), can also act like a [JavaScript switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch) using [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop and named slots
 
-> **Note**: Designed to be used in combination with the [`<Show>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Show) component, not required when using [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop
+> **Note**: Designed to be used in combination with the [`<Show>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Show) component, but it is not required when using [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop
 
 ## When do I Use This?
 
