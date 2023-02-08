@@ -1,6 +1,6 @@
 ## `0.25`
 
-- Removed 'mode' prop from `<Link>` and `<Navigation>`
+- Simplified `<Link>` and `<Navigation>` by removing `mode` prop
 
 ## `0.24`
 
