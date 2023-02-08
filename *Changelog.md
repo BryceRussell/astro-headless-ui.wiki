@@ -1,3 +1,7 @@
+## `0.25`
+
+- Removed 'mode' prop from `<Link>` and `<Navigation>`
+
 ## `0.24`
 
 - Added `loop` prop to `<Map>`
@@ -57,18 +61,20 @@
 - Added `<ThemeToggle>` a dark mode button/script
 - Added `<ThemeIcon>`, animated icon switch on theme change, shows an icon related to the current theme
 
-## `0.14`
+## ...
+
+**`0.14`**
 
 - Remove trailing slashes from [`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb) [`url`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb#url-urlstring)
 - Refactor `<NetworkProp>`
 
-## `0.13`
+**`0.13`**
 
 - Added ability to [target page number](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination#number) for alternative render inside [`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)
 using slots
 - Fix package.json
 
-## `0.12`
+**`0.12`**
 
 - Added [`defaults`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation#defaults-linkprops) prop to [`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)
 - Fix repository link in package.json 
