@@ -5,7 +5,6 @@ An anchor `a` element that changes when active (`href` matches `Astro.url.pathna
 - Add text to link using prop
 - Pass attributes if active
 - Define an alternative render if link is active using the `active` slot
-- **New**: Added `mode` prop to control how active attributes are passed to a link
 
 **Example**:
 
@@ -13,7 +12,7 @@ An anchor `a` element that changes when active (`href` matches `Astro.url.pathna
 ---
 import { Link } from 'astro-headless-ui';
 ---
-<Link href="/" class="link" active={{class: " active"}}>Home</Link>
+<Link href="/" class="link" active={{class: "active"}}>Home</Link>
 ```
 
 **Output**:
@@ -29,31 +28,13 @@ import { Link } from 'astro-headless-ui';
 
 ## Props
 
-### `active?: Active`
+### `active?: Props`
 
-```ts
-interface Active extends HTMLAttributes<'a'> {
-    text?: string;
-}
-```
-
-Attributes passed to link when active, can also change the text of a link if active
-
-### `mode?: 'join'|'spread'|'replace'`
-
-**Default**: `join`
-
-Controls how the `active` prop is passed/added to a link when active
-
-`join`: Join default and active attributes together (`default[key] += active[key]`), the `text` key will be replaced instead of joined
-
-`spread`: Spread the active attributes over default attributes (`{...default, ...active}`)
-
-`replace`: Only pass `active` attributes, all other attributes are ignored
+An object of props passed to the link when it is active
 
 ### `text?: string`
 
-Add text to your link, useful for controlling the text of a link when active/inactive
+Adds text inside your link, useful for controlling text when link is active
 
 ### `...attrs`
 
