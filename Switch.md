@@ -20,7 +20,7 @@ import { Switch, When } from 'astro-headless-ui';
     <When slot="1">
         <h1>1 is True</h1>
     </When>
-    <When slot="2" when={true}>
+    <When slot="2" is={true}>
         <h1>2 is True</h1>
     </When>
     <When slot="3">
@@ -100,13 +100,13 @@ You can also use the [`name`](https://github.com/BryceRussell/astro-headless-ui/
 ```jsx
 <Switch>
     <h1>Default is True</h1>
-    <When slot="1" when={false}>
+    <When slot="1" is={false}>
         <h1>One is True</h1>
     </When>
-    <When slot="2" when={true}>
+    <When slot="2" is={true}>
         <h1>Two is True</h1>
     </When>
-    <When slot="3" when={false}>
+    <When slot="3" is={false}>
         <h1>Three is True</h1>
     </When>
 </Switch>
