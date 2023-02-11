@@ -156,7 +156,7 @@ This example will render a random slot every time it gets rendered
 You can pass argument to slots using the [`args`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#args-recordstring-any) prop
 
 ```jsx
-<Switch name="2" obj={{
+<Switch name="2" args={{
     'default': 'Default',
     '1': 'One',
     '2': 'Two',
