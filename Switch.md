@@ -1,6 +1,6 @@
-Static flow component similar to [SolidJS `<Switch>`](https://www.solidjs.com/docs/latest/api#switchmatch), can also act like a [JavaScript switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch) using [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop and named slots
+Static flow component similar to [SolidJS `<Switch>`](https://www.solidjs.com/docs/latest/api#switchmatch), can also act similar to a [JavaScript switch statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/switch) using [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop
 
-> **Note**: Designed to be used in combination with the [`<Show>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Show) component, this it is not required when using [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop
+> **Note**: Designed to be used with the [`<When>`](https://github.com/BryceRussell/astro-headless-ui/wiki/When) component, this it is not required when using [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop
 
 ## When do I Use This?
 
@@ -12,20 +12,20 @@ There are two ways of using this switch component
 
 ```jsx
 ---
-import { Switch, Show } from 'astro-headless-ui';
+import { Switch, When } from 'astro-headless-ui';
 ---
-// Using numbered slots with `<Show>`
+// Using with `<When>`
 <Switch>
     <h1>Default is True</h1>
-    <Show slot="1">
+    <When slot="1">
         <h1>1 is True</h1>
-    </Show>
-    <Show slot="2" when={true}>
+    </When>
+    <When slot="2" when={true}>
         <h1>2 is True</h1>
-    </Show>
-    <Show slot="3">
+    </When>
+    <When slot="3">
         <h1>3 is True</h1>
-    </Show>
+    </When>
 </Switch>
 
 // Using 'name' prop with named slots
@@ -47,9 +47,9 @@ import { Switch, Show } from 'astro-headless-ui';
 
 **[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#using-name-prop-and-named-slots)**
 
-Name of slot to render
+A named slot, lets you choose what slot gets rendered, if no slot if passed the [`default`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#slots-default) slot is rendered
 
-[`<Show>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Show) is not required when using this prop
+[`<When>`](https://github.com/BryceRussell/astro-headless-ui/wiki/When) is not required when using this prop
 
 ### `default?: string`
 
@@ -61,13 +61,13 @@ Default/fallback slot name
 
 **[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#passing-arguments-to-slot-functions)**
 
-Use this object to pass arguments to slot functions using slot names as a key and an argument as its value, requires [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop
+An object that passes arguments to slot functions, use slot names as a key with an argument as its value, requires [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string)
 
-### `key?: string`
+### `arg?: string`
 
-**Default**: [`default`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#default-string) prop
+**Default**: value of [`default`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#default-string) prop
 
-Key of default/fallback arguments when using [`args`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#args-recordstring-any) prop
+Key to default/fallback argument when using [`args`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#args-recordstring-any) prop
 
 ## Slot arguments
 
@@ -77,36 +77,38 @@ Slot arguments can be passed to any slot function using the [`name`](https://git
 
 ## Slots
 
-### [number]
+### `default`
+
+Fallback slot 
+
+### `[name]`
+
+Expects a [`<When>`](https://github.com/BryceRussell/astro-headless-ui/wiki/When) component with a named slot by default, the name does not matter. Slots are checked in order for content, the first slot that contains content will be rendered
 
 **[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#using-numbers-slots-and-)**
 
-Expects the use of the [`<Show>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Show) component ordered using numbered named slots by default. Slots are checked in order for content, the first slot that contains content will be rendered
+#### Using `name` prop
 
-### [name]
-
-**Requires**: [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop
+You can also use the [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop to control which slot gets rendered
 
 **[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#using-name-prop-and-named-slots)**
 
-Add a rendering option to your `<Switch>` using a named slot
-
 ## Examples
 
-### Using numbers slots and [`<Show>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Show)
+### Using numbers slots and [`<When>`](https://github.com/BryceRussell/astro-headless-ui/wiki/When)
 
 ```jsx
 <Switch>
     <h1>Default is True</h1>
-    <Show slot="1" when={false}>
+    <When slot="1" when={false}>
         <h1>One is True</h1>
-    </Show>
-    <Show slot="2" when={true}>
+    </When>
+    <When slot="2" when={true}>
         <h1>Two is True</h1>
-    </Show>
-    <Show slot="3" when={false}>
+    </When>
+    <When slot="3" when={false}>
         <h1>Three is True</h1>
-    </Show>
+    </When>
 </Switch>
 ```
 ```html
