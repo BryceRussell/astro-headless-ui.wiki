@@ -1,3 +1,7 @@
+## `0.27`
+
+- Final refactor on `<Switch>`, fixed bug with `default` slot and `name` prop
+
 ## `0.26`
 
 Suppose to be `v0.25` but accidentally patched twice
