@@ -28,6 +28,7 @@ HTML Element generator, mostly takes advantage of Astro's slot API
 <br>
 **[`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)**
 **[`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)**
+**`<TableOfContents>`**
 **[`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)**
 **[`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)**
 **[`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)**
