@@ -21,15 +21,17 @@ HTML Element with an attached stylesheet
 
 HTML Element generator, mostly takes advantage of Astro's slot API
 
+**[`<When>`](https://github.com/BryceRussell/astro-headless-ui/wiki/When)**
+**[`<Switch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch)**
+**[`<Map>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Map)**
+<br>
+<br>
 **[`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)**
 **[`<Navigation>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Navigation)**
 **[`<Breadcrumb>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Breadcrumb)**
 **[`<Paginate>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Paginate)**
 **[`<Pagination>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Pagination)**
 **[`<Rating>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Rating)**
-**[`<When>`](https://github.com/BryceRussell/astro-headless-ui/wiki/When)**
-**[`<Switch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch)**
-**[`<Map>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Map)**
 
 ### Client Component
 
