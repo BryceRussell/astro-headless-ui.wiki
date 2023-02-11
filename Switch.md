@@ -115,12 +115,35 @@ You can also use the [`name`](https://github.com/BryceRussell/astro-headless-ui/
 <h1>Two is True</h1>
 ```
 
+### Using Frontmatter Variables
+
+```jsx
+---
+const one = false;
+const two = true;
+const three = true;
+const four = false;
+---
+<Switch>
+    <h1>Default is True</h1>
+    <When slot="1" {one} {four}>
+        <h1>One is True</h1>
+    </When>
+    <When slot="2" {two} {three}>
+        <h1>Two is True</h1>
+    </When>
+</Switch>
+```
+```html
+<h1>Two is True</h1>
+```
+
 ### Using [`name`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch#name-string) prop and named slots
 
 This example will render a random slot every time it gets rendered
 
 ```jsx
-<Switch name="Math.floor(Math.random() * 3)+''">
+<Switch name={Math.floor(Math.random() * 3)+''}>
     <h1>Default is True</h1>
     <h1 slot="1">One is True</h1>
     <h1 slot="2">Two is True</h1>
