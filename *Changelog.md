@@ -4,8 +4,8 @@
 - Total refactor on `<When>`
   - Can now pass variables like `<When {variable}>`
   - Pass multiple expressions `<When anything={true} anyname={false}>`
-- Tiny refactor on `<Switch>`
-- Tiny refactor on `<TableOfContents>`, add ability to pass attributes to first `<ol>` and `<a>` tags
+- Tiny refactor on `<Switch>`, stop unnecessary slot rendering
+- Tiny refactor on `<TableOfContents>`, add ability to pass attributes to first `<ol>` tag and `<a>` tags
 - Simplified `<Link>` and `<Navigation>` by removing `mode` prop
 
 ## `0.24`
