@@ -28,7 +28,7 @@ import { Switch, When } from 'astro-headless-ui';
     </When>
 </Switch>
 
-// Using 'name' prop with named slots
+// Using 'name' prop
 <Switch name="two">
     <h1>Default is True</h1>
     <h1 slot="one">One</h1>
