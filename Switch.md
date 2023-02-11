@@ -18,27 +18,27 @@ import { Switch, When } from 'astro-headless-ui';
 <Switch>
     <h1>Default is True</h1>
     <When slot="1">
-        <h1>1 is True</h1>
+        <h1>One</h1>
     </When>
     <When slot="2" is={true}>
-        <h1>2 is True</h1>
+        <h1>Two</h1>
     </When>
     <When slot="3">
-        <h1>3 is True</h1>
+        <h1>Three</h1>
     </When>
 </Switch>
 
 // Using 'name' prop with named slots
 <Switch name="two">
     <h1>Default is True</h1>
-    <h1 slot="one">1 is True</h1>
-    <h1 slot="two">2 is True</h1>
-    <h1 slot="three">3 is True</h1>
+    <h1 slot="one">One</h1>
+    <h1 slot="two">Two</h1>
+    <h1 slot="three">Three</h1>
 </Switch>
 ```
 **Output**
 ```html
-<h1>2 is True</h1>
+<h1>Two</h1>
 ```
 
 ## Props
