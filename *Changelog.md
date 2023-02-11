@@ -1,9 +1,9 @@
 ## `0.25`
 
 - Renamed `<Show>` to `<When>`
-- Total refactor on `<When>`
-  - Can now pass variables like `<When {variable}>`
-  - Pass multiple expressions `<When anything={true} anyname={false}>`
+- Total refactor on `<When>`, use any/all prop names, this lets you:
+  - Pass variables like `<When {variable}>`
+  - Pass multiple props `<When expr={true} this={false}>`
 - Tiny refactor on `<Switch>`, stop unnecessary slot rendering
 - Tiny refactor on `<TableOfContents>`, add ability to pass attributes to first `<ol>` tag and `<a>` tags
 - Simplified `<Link>` and `<Navigation>` by removing `mode` prop
