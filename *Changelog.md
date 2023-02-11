@@ -1,4 +1,4 @@
-## `0.25`
+## `0.26`
 
 - Renamed `<Show>` to `<When>`
 - Total refactor on `<When>`, use any/all prop names, this lets you:
