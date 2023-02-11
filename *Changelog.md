@@ -1,5 +1,7 @@
 ## `0.26`
 
+Suppose to be `v0.25` but accidentally patched twice
+
 - Renamed `<Show>` to `<When>`
 - Total refactor on `<When>`, use any/all prop names, this lets you:
   - Pass variables like `<When {variable}>`
@@ -62,12 +64,12 @@
 - Refactor `<ThemeToggle>` into a more advanced multi theme script
 - Refactor [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) and `<ThemeIcon>` into new more consistent pattern for style components
 
-## `0.15`
+## ...
+
+**`0.15`**
 
 - Added `<ThemeToggle>` a dark mode button/script
 - Added `<ThemeIcon>`, animated icon switch on theme change, shows an icon related to the current theme
-
-## ...
 
 **`0.14`**
 
