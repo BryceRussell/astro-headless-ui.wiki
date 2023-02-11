@@ -8,13 +8,25 @@ This component is mostly used as a child slot inside of a [`<Switch>`](https://g
 
 ```jsx
 ---
-import { Show } from 'astro-headless-ui';
+import { When } from 'astro-headless-ui';
+
+const bool = true;
 ---
-<Show when={true}>
+<When {bool}>
     <h1>I am True</h1>
-</Show>
+</When>
+
+<When when={true}>
+    <h1>I am True</h1>
+</When>
+
+<When when={true} and={true}>
+    <h1>I am True</h1>
+</When>
 ```
 ```html
+<h1>I am True</h1>
+<h1>I am True</h1>
 <h1>I am True</h1>
 ```
 
@@ -22,32 +34,26 @@ import { Show } from 'astro-headless-ui';
 
 ## Props
 
-### `when?: boolean`
-
-**Default**: `false`
-
-If `true` renders the `default` slot
-
-if `false` renders the `false` slot
+There are no defined props, instead every prop is tested using `Boolean()` if all props return `true` then the `default` slot gets rendered, if one of the props returns `false` then the `false` slot is rendered
 
 ## Slots
 
 ### `default`
 
-Rendered if `when` prop is `true`
+Rendered if all props tested with `Boolean()` return `true` 
 
 ### `false`
 
-Rendered if `when` prop is `false`
+Rendered if at least one prop tested with `Boolean()` returns `false`
 
 ## Examples
 
 ### Conditional
 
 ```jsx
-<Show when={true}>
+<When if={true}>
     <h1>I am True</h1>
-</Show>
+</When>
 ```
 ```html
 <h1>I am True</h1>
@@ -58,10 +64,10 @@ Rendered if `when` prop is `false`
 Create a ternary by taking advantage of the `false` slot
 
 ```jsx
-<Show when={false}>
+<When if={false}>
     <h1>I am true</h1>
     <h1 slot='false'>I am false</h1>
-</Show>
+</When>
 ```
 ```html
 <h1>I am false</h1>
@@ -71,16 +77,16 @@ Create a ternary by taking advantage of the `false` slot
 
 ```jsx
 <Switch>
-    <h3>This is a fallback</h3>
-    <Show slot="1" when={false}>
+    <h3>This is the Default</h3>
+    <When slot="1" is={false}>
         <h1>1 is True</h1>
-    </Show>
-    <Show slot="2" when={true}>
+    </When>
+    <When slot="2" is={true}>
         <h1>2 is True</h1>
-    </Show>
-    <Show slot="3" when={true}>
+    </When>
+    <When slot="3" is={true}>
         <h1>3 is True</h1>
-    </Show>
+    </When>
 </Switch>
 ```
 ```html
