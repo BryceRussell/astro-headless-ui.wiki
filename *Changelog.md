@@ -3,7 +3,7 @@
 Suppose to be `v0.25` but accidentally patched twice
 
 - Renamed `<Show>` to `<When>`
-- Total refactor on `<When>`, use any/all prop names, this lets you:
+- Total refactor on `<When>` to use all props when deciding to render, this lets you:
   - Pass variables like `<When {variable}>`
   - Pass multiple props `<When expr={true} this={false}>`
 - Tiny refactor on `<Switch>`, stop unnecessary slot rendering
