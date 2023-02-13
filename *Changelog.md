@@ -1,6 +1,7 @@
 ## `0.27`
 
-- Final refactor on `<Switch>`, fixed bug with `default` slot and `name` prop
+- Rename `<Map>` to `<For>`, more familiar and fits `loop` prop better, maybe opens up possibility of an actual Map component?
+- Final refactor on `<Switch>`, fixed bug with `default` slot and `name` prop, no more unnecessary rendering 
 - Tiny refactor on `<CodeCopy>`, should be a bit faster
 
 ## `0.26`
