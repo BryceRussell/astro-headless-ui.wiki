@@ -1,6 +1,7 @@
 ## `0.27`
 
 - Final refactor on `<Switch>`, fixed bug with `default` slot and `name` prop
+- Tiny refactor on `<CodeCopy>`, should be a bit faster
 
 ## `0.26`
 
