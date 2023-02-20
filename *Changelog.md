@@ -1,3 +1,7 @@
+## `0.28`
+
+- Remove `console.log()` from debugging
+
 ## `0.27`
 
 - Fixed bug with `<Breadcrumb>` where `href` attributes sometimes did not start with a slash `/`
@@ -59,19 +63,19 @@ Suppose to be `v0.25` but accidentally patched twice
 - Fix import typos that only showed after publishing
 - Temporarily removed `<NetworkProp>` from exporting due to weird bug (It was a space in the project folder)
 
-## `0.17`
+## ...
+
+**`0.17`**
 
 - Added `<CodeCopy>` a copy code button that gets attached to code blocks
 - Renamed `<ThemeIcon>` to `<IconSwitch>` because it also works with `<CodeCopy>`
 - Rename `<ThemeToggle>` to `<MultiThemeToggle>` to be more consise and match `<DarkThemeToggle>`
 
-## `0.16`
+**`0.16`**
 
 - Old `<ThemeToggle>` renamed `<DarkThemeToggle>`, a simpler theme toggle for websites with only light/dark
 - Refactor `<ThemeToggle>` into a more advanced multi theme script
 - Refactor [`<AnimatedSpriteSheet>`](https://github.com/BryceRussell/astro-headless-ui/wiki/AnimatedSpriteSheet) and `<ThemeIcon>` into new more consistent pattern for style components
-
-## ...
 
 **`0.15`**
 
