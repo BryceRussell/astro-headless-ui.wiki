@@ -1,4 +1,4 @@
-Similar to `.map()` but you can target indexes of array for alternative render using slots
+Similar to using `.map()` but customizable using slots, can also loop `x` number of times
 
 ## Features
 
@@ -10,47 +10,47 @@ Similar to `.map()` but you can target indexes of array for alternative render u
 
 ## When do I use this?
 
-Use this component when your trying to use `.map()` but want to target different indexes for alternative render, or you want to loop X number of times
+Use this component when your trying to use `.map()` but want to target different indexes for alternative render, or you want to loop `x` number of times
 
 ## How to Use
 
 ```jsx
-<Map {...['one', 'two', 'three']}>
+<For {...['one', 'two', 'three']}>
     {i => <li>{i}</li>}
-</Map>
+</For>
 ```
 ```html
 <li>one</li>
 <li>two</li>
 <li>three</li>
 ```
-**[Examples](https://github.com/BryceRussell/astro-headless-ui/wiki/Map/#examples)**
+**[Examples](https://github.com/BryceRussell/astro-headless-ui/wiki/For/#examples)**
 
 ## Props
 
 ### `{...any[]}`
 
-**[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Map/#basic-example)**
+**[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/For/#basic-example)**
 
 This component expects an array to be spread over its props like:
 
 ```jsx
-<Map {...[1, 2, 3]}>
+<For {...[1, 2, 3]}>
 ```
 
-> **Note**: You cannot use the `loop` prop when using spread syntax `<Map {...[]}>`
+> **Note**: You cannot use the `loop` prop when using spread syntax `<For {...[]}>`
 
 ### `loop?: number`
 
-**[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Map/#using-loop-prop)**
+**[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/For/#using-loop-prop)**
 
-Make the map loop x number of times, returns current index as slot argument
+Make loops x number of times, returns current index as slot argument
 
-> **Note**: You cannot use the spread syntax `<Map {...[]}>` when using the `loop` prop
+> **Note**: You cannot use the spread syntax `<For {...[]}>` when using the `loop` prop
 
 ## Slot Arguments
 
-**[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Map/#using-slot-arguments)**
+**[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/For/#using-slot-arguments)**
 Access current value in array using slot function arguments
 ```ts
 interface Arguments {
@@ -60,9 +60,9 @@ interface Arguments {
 }
 ```
 ```jsx
-<Map {...['one', 'two', 'three']}>
+<For {...['one', 'two', 'three']}>
     {(value, index, array) => ...}
-</Map>
+</For>
 ```
 
 ## Slots
@@ -73,7 +73,7 @@ Default/fallback render if no slot is defined
 
 ### `[number]`
 
-**[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/Map/#target-indexes-using-named-slots)**
+**[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/For/#target-indexes-using-named-slots)**
 
 Target an index in passed array using a number as a named slot
 
@@ -84,9 +84,9 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
 ### Basic example
 
 ```jsx
-<Map {...['one', 'two', 'three']}>
+<For {...['one', 'two', 'three']}>
     {i => <li>{i}</li>}
-</Map>
+</For>
 ```
 ```html
 <li>one</li>
@@ -94,12 +94,12 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
 <li>three</li>
 ```
 
-### Using [`loop`](https://github.com/BryceRussell/astro-headless-ui/wiki/Map/#loop-number) prop
+### Using [`loop`](https://github.com/BryceRussell/astro-headless-ui/wiki/For/#loop-number) prop
 
 ```jsx
-<Map loop={3}>
+<For loop={3}>
     {i => <li>{i}</li>}
-</Map>
+</For>
 ```
 ```html
 <li>0</li>
@@ -110,12 +110,12 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
 ### Using slot arguments
 
 ```jsx
-<Map {...['one', 'two', 'three']}>
+<For {...['one', 'two', 'three']}>
   {i => <li>{i}</li>}
   <second slot="1">
     {i => <li>{i} (Second)</li>}
   </second>
-</Map>
+</For>
 ```
 ```html
 <li>one</li>
@@ -126,12 +126,12 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
 ### Target indexes using named slots
 
 ```jsx
-<Map {...['one', 'two', 'three']}>
+<For {...['one', 'two', 'three']}>
   {i => <li>{i}</li>}
   <last slot="-1">
     {i => <li>{i} (last)</li>}
   </last>
-</Map>
+</For>
 ```
 ```html
 <li>one</li>
@@ -142,13 +142,13 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
 ### Nested mapping
 
 ```jsx
-<Map {...['one', 'two', 'three']}>
+<For {...['one', 'two', 'three']}>
   {i => <li>
     {i}
     <ul>                       
-      <Map {...i}>
+      <For {...i}>
         {i => <li>{i}</li>}
-      </Map>
+      </For>
     </ul>
   </li>}
 </Map>
