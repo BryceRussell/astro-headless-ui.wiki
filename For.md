@@ -151,5 +151,5 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
       </For>
     </ul>
   </li>}
-</Map>
+</For>
 ```
