@@ -44,7 +44,7 @@ This component expects an array to be spread over its props like:
 
 **[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/For/#using-loop-prop)**
 
-Make loops x number of times, returns current index as slot argument
+Loop x number of times, returns current index as slot argument
 
 > **Note**: You cannot use the spread syntax `<For {...[]}>` when using the `loop` prop
 
