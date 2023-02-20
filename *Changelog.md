@@ -1,6 +1,7 @@
 ## `0.27`
 
-- Rename `<Map>` to `<For>`, more familiar and fits `loop` prop better, maybe opens up possibility of an actual Map component?
+- Fixed bug with `<Breadcrumb>` where `href` attributes sometimes did not start with a slash `/`
+- Rename `<Map>` to `<For>`, the name is more familiar and fits the new `loop` prop better
 - Final refactor on `<Switch>`, fixed bug with `default` slot and `name` prop, no more unnecessary rendering 
 - Tiny refactor on `<CodeCopy>`, should be a bit faster
 
