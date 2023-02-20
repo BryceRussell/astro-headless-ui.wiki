@@ -107,7 +107,7 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
 <li>2</li>
 ```
 
-### Using slot arguments
+### Target an index using a named slot
 
 ```jsx
 <For {...['one', 'two', 'three']}>
@@ -123,7 +123,7 @@ Use negative numbers to target the end of the array (`-1` targets last item in a
 <li>three</li>
 ```
 
-### Target indexes using named slots
+### Target end of array using negative named slots
 
 ```jsx
 <For {...['one', 'two', 'three']}>
