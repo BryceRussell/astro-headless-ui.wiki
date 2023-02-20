@@ -51,6 +51,7 @@ Loop x number of times, returns current index as slot argument
 ## Slot Arguments
 
 **[Example](https://github.com/BryceRussell/astro-headless-ui/wiki/For/#using-slot-arguments)**
+
 Access current value in array using slot function arguments
 ```ts
 interface Arguments {
