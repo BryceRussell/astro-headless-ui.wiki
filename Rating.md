@@ -39,13 +39,19 @@ The number of times the `active` slot is rendered, the numerator
 
 ### `active`
 
-This slot represents an element that is 'active' or `true`. When creating a star rating for a product this slot should contain a full/solid/colored/'active' star
+This slot represents an element that is 'active' or `true`
+
+When creating a star rating for a product this slot should contain a full/solid/colored/'active' star
 
 
 ### `half`
 
-This slot is rendered only once between the `active` and `disabled` slots if the `active` prop is a decimal (`2.1`, `3.5`, `7.9`). When creating a star rating for a product this slot should contain a half star
+This slot is rendered only once between the `active` and `disabled` slots if the `active` prop has a decimal (`2.1`, `3.5`, `7.9`).
+
+When creating a star rating for a product this slot should contain a half star
 
 ### `disabled`
 
-This slot represents an element that is 'disabled' or `false`. When creating a star rating for a product this slot should contain a gray/outlined/'disabled' star
+This slot represents an element that is 'disabled' or `false`
+
+When creating a star rating for a product this slot should contain a gray/outlined/'disabled' star
