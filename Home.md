@@ -24,6 +24,7 @@ HTML Element generator, mostly takes advantage of Astro's slot API
 **[`<When>`](https://github.com/BryceRussell/astro-headless-ui/wiki/When)**
 **[`<Switch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Switch)**
 **[`<For>`](https://github.com/BryceRussell/astro-headless-ui/wiki/For)**
+**[`<Wrap>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Wrap)**
 <br>
 <br>
 **[`<Link>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Link)**
