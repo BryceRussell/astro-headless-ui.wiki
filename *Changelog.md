@@ -1,3 +1,7 @@
+## `0.29`
+
+- Added **[`<Wrap>`](https://github.com/BryceRussell/astro-headless-ui/wiki/Wrap)**, which allows you to conditionally wrap a component
+
 ## `0.28`
 
 - Remove `console.log()` from debugging
@@ -58,12 +62,12 @@ Suppose to be `v0.25` but accidentally patched twice
 - Add start for `<TableOfContents>`, on pause until slots can be passed recursively or will have to use `astro-json-element`
 - Tiny refactor on **[`<IconSwitch>`](https://github.com/BryceRussell/astro-headless-ui/wiki/IconSwitch)**, removed opinionated defaults
 
-## `0.18-0.19`
+## Older Versions
+
+**`0.18-0.19`**
 
 - Fix import typos that only showed after publishing
 - Temporarily removed `<NetworkProp>` from exporting due to weird bug (It was a space in the project folder)
-
-## Older Versions
 
 **`0.17`**
 
