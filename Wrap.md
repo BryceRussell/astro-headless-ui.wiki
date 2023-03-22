@@ -4,7 +4,7 @@ Conditionally wrap elements
 
 ```jsx
 ---
-import { Rating } from 'astro-headless-ui';
+import { Wrap } from 'astro-headless-ui';
 ---
 <Wrap wrap={true} as="div" class="test">
  <a href="#">Link</a>
