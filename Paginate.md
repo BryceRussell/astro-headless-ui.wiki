@@ -76,8 +76,10 @@ interface Page {
     end: number; // Index of last item on current page
     size: number; // How many items per-page
     total: number; // The total number of items across all pages
-    current: number; // The current page number, starting with 1
-    last: number; // The total number of pages
+    currentPage: number; // The current page number, starting with 1
+    current: number; // DEPRECATED - Use currentPage, will be removed in 0.1.0
+    lastPage: number; // The total number of pages
+    last: number; // // DEPRECATED - Use lastPage, will be removed in 0.1.0
 }
 ```
 
@@ -149,7 +151,7 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
             ))}
         </section>
         <nav>
-            <Pagination url="/posts" total={page.last} current={page.current}>
+            <Pagination url="/posts" total={page.lastPage} current={page.currentPage}>
                 <active slot="active">{page => <span>{page.number}</span>}</active>
                 <span slot="disabled">...</span>
                 {page => <a href={page.href}>{page.number}</a>}
@@ -244,7 +246,7 @@ const posts = await fetch('https://jsonplaceholder.typicode.com/posts')
             ))}
         </section>
         <nav>
-            <Pagination index url="/posts" total={page.last} current={page.current}>
+            <Pagination index url="/posts" total={page.lastPage} current={page.currentPage}>
                 <active slot="active">{page => <span>{page.number}</span>}</active>
                 <span slot="disabled">...</span>
                 {page => <a href={page.href}>{page.number}</a>}
