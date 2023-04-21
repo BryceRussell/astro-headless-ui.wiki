@@ -1,6 +1,6 @@
 ## `0.0.30`
 
-- Update API for `<Paginate>` to match Astro's `paginate()` for less confusion and better typing
+- Thanks [@stephansama](https://github.com/stephansama/)! - Update API for `<Paginate>` to match Astro's `paginate()` for less confusion and better typing
   - Slot arguments `last` and `current` have been renamed to `lastPage` and `currentPage`
   - Added `url.current`, `url.prev`, and `url.next` to slot argument
 
